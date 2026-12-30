@@ -1,0 +1,2001 @@
+subject,topic,quiz_score,revisions_count,days_since_last_revision,study_time_mins,mistakes_count,forgetting_risk_pct,risk_level,requires_immediate_revision
+Algorithms & Data Structures,Recursion,54.0,1,18,45,6,83.9,HIGH,1
+Database Management Systems,SQL JOIN,74.0,2,8,60,3,25.3,LOW,0
+Programming & Scripting,Python Functions,94.0,4,2,75,0,2.6,LOW,0
+Database Management Systems,DBMS Normalization,58.0,1,21,50,5,84.3,HIGH,1
+Algorithms & Data Structures,Data Structures,78.0,2,10,90,2,26.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,68.0,1,14,80,4,60.1,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,48.0,0,24,40,7,100.0,HIGH,1
+Computer Networks,TCP/IP Protocol,90.0,3,3,60,1,5.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,54.7,3,10,74,3,29.0,LOW,0
+Software Engineering,Object-Oriented Design,78.5,2,0,88,1,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,88.7,0,0,103,0,0.9,LOW,0
+Cybersecurity,Public Key Cryptography,71.8,1,45,38,4,95.7,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,54.1,0,13,86,3,94.5,HIGH,1
+Operating Systems,Deadlock Prevention,79.6,1,8,25,0,37.0,LOW,0
+Database Management Systems,SQL JOIN,75.1,4,1,84,1,0.0,LOW,0
+Database Management Systems,SQL JOIN,100.0,5,11,89,0,8.8,LOW,0
+Algorithms & Data Structures,Recursion,63.9,1,4,52,4,27.1,LOW,0
+Software Engineering,Object-Oriented Design,72.2,0,23,42,1,99.8,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,47.5,2,12,26,5,60.3,MEDIUM,1
+Algorithms & Data Structures,Data Structures,57.6,1,0,81,3,0.5,LOW,0
+Cybersecurity,Public Key Cryptography,50.5,2,28,89,4,75.2,HIGH,1
+Software Engineering,Object-Oriented Design,96.0,4,11,83,0,12.6,LOW,0
+Cybersecurity,Public Key Cryptography,62.0,4,9,74,3,18.7,LOW,0
+Computer Networks,TCP/IP Protocol,54.8,0,9,31,6,93.5,HIGH,1
+Computer Architecture,Cache Memory,73.8,1,8,55,1,38.3,LOW,0
+Algorithms & Data Structures,Recursion,53.5,2,14,36,4,56.0,MEDIUM,1
+Algorithms & Data Structures,Recursion,83.1,2,7,89,3,20.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,51.8,2,5,81,6,27.1,LOW,0
+Software Engineering,Object-Oriented Design,81.6,0,8,75,2,69.2,MEDIUM,0
+Cybersecurity,Public Key Cryptography,48.8,2,2,61,4,13.5,LOW,0
+Database Management Systems,SQL JOIN,78.6,2,2,85,4,7.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,75.5,2,9,74,2,25.3,LOW,0
+Cybersecurity,Public Key Cryptography,81.9,0,3,64,2,36.6,LOW,0
+Database Management Systems,DBMS Normalization,70.4,2,1,69,3,2.6,LOW,0
+Database Management Systems,SQL JOIN,74.6,2,12,25,3,38.4,LOW,0
+Algorithms & Data Structures,Recursion,47.2,1,16,59,4,82.0,HIGH,1
+Cybersecurity,Public Key Cryptography,98.5,1,10,64,0,32.7,LOW,0
+Operating Systems,Deadlock Prevention,84.6,2,10,75,0,23.3,LOW,0
+Programming & Scripting,Python Functions,96.7,0,45,71,0,99.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,66.8,5,39,80,3,51.0,MEDIUM,1
+Algorithms & Data Structures,Data Structures,61.8,1,5,37,5,34.8,LOW,0
+Programming & Scripting,Python Functions,66.0,2,45,64,3,82.3,HIGH,1
+Database Management Systems,SQL JOIN,83.8,0,14,47,0,86.6,HIGH,1
+Computer Architecture,Cache Memory,71.8,4,8,67,4,15.9,LOW,0
+Algorithms & Data Structures,Recursion,62.4,0,26,40,4,99.2,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,46.3,0,45,93,5,100.0,HIGH,1
+Algorithms & Data Structures,Recursion,52.9,2,17,50,5,61.3,MEDIUM,1
+Database Management Systems,DBMS Normalization,62.0,1,14,72,3,61.9,MEDIUM,1
+Programming & Scripting,Python Functions,67.2,0,39,56,3,100.0,HIGH,1
+Algorithms & Data Structures,Data Structures,49.6,0,2,50,5,46.0,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,51.7,2,0,113,3,0.3,LOW,0
+Artificial Intelligence & ML,Machine Learning,74.2,1,1,81,0,3.3,LOW,0
+Algorithms & Data Structures,Recursion,92.0,0,35,46,0,99.6,HIGH,1
+Computer Architecture,Cache Memory,68.6,3,12,125,3,25.8,LOW,0
+Software Engineering,Object-Oriented Design,82.8,2,1,88,2,3.6,LOW,0
+Cybersecurity,Public Key Cryptography,74.6,4,2,56,2,4.1,LOW,0
+Operating Systems,Deadlock Prevention,89.1,1,3,32,3,15.3,LOW,0
+Database Management Systems,SQL JOIN,84.0,2,19,68,0,39.6,LOW,0
+Computer Networks,TCP/IP Protocol,96.6,2,1,107,0,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,82.1,3,1,47,1,3.6,LOW,0
+Computer Networks,TCP/IP Protocol,81.2,1,0,51,2,0.0,LOW,0
+Database Management Systems,DBMS Normalization,92.0,1,4,89,2,13.9,LOW,0
+Database Management Systems,DBMS Normalization,90.7,5,13,71,1,14.5,LOW,0
+Artificial Intelligence & ML,Machine Learning,71.6,0,20,45,2,97.7,HIGH,1
+Algorithms & Data Structures,Data Structures,75.5,3,25,19,2,52.6,MEDIUM,0
+Database Management Systems,DBMS Normalization,84.3,1,5,33,0,23.8,LOW,0
+Programming & Scripting,Python Functions,77.3,0,7,31,2,70.3,HIGH,1
+Algorithms & Data Structures,Recursion,50.1,1,7,81,5,47.0,MEDIUM,1
+Algorithms & Data Structures,Data Structures,70.6,5,0,87,3,0.1,LOW,0
+Database Management Systems,SQL JOIN,66.2,1,45,44,2,97.7,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,90.4,1,2,37,0,8.1,LOW,0
+Database Management Systems,SQL JOIN,61.9,1,7,22,5,46.5,MEDIUM,1
+Programming & Scripting,Python Functions,87.1,1,32,101,1,73.8,HIGH,1
+Algorithms & Data Structures,Recursion,68.9,1,16,59,4,65.9,MEDIUM,1
+Algorithms & Data Structures,Recursion,63.0,1,3,94,3,18.0,LOW,0
+Algorithms & Data Structures,Data Structures,81.7,1,3,82,1,12.0,LOW,0
+Database Management Systems,DBMS Normalization,76.4,2,5,28,2,16.5,LOW,0
+Database Management Systems,SQL JOIN,88.9,1,20,57,1,62.1,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,70.3,2,2,98,4,4.5,LOW,0
+Software Engineering,Object-Oriented Design,78.2,2,7,47,2,22.2,LOW,0
+Computer Architecture,Cache Memory,45.7,1,45,58,3,98.8,HIGH,1
+Software Engineering,Object-Oriented Design,51.2,2,7,85,3,32.0,LOW,0
+Operating Systems,Deadlock Prevention,76.2,1,24,34,2,77.4,HIGH,1
+Computer Architecture,Cache Memory,75.9,1,5,45,2,24.9,LOW,0
+Algorithms & Data Structures,Data Structures,51.1,1,8,54,5,54.9,MEDIUM,1
+Computer Networks,TCP/IP Protocol,97.8,2,2,54,0,4.8,LOW,0
+Operating Systems,Deadlock Prevention,99.8,1,7,51,0,22.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,100.0,0,7,91,0,51.7,MEDIUM,0
+Computer Networks,TCP/IP Protocol,62.3,2,22,76,4,60.6,MEDIUM,1
+Computer Networks,TCP/IP Protocol,75.1,2,18,85,1,42.6,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,88.2,1,1,75,0,2.1,LOW,0
+Computer Architecture,Cache Memory,49.5,1,4,76,4,29.0,LOW,0
+Database Management Systems,DBMS Normalization,77.5,0,44,64,4,99.8,HIGH,1
+Computer Networks,TCP/IP Protocol,76.0,1,21,109,1,64.6,MEDIUM,0
+Database Management Systems,DBMS Normalization,61.1,2,4,51,2,16.5,LOW,0
+Database Management Systems,DBMS Normalization,78.6,1,7,15,4,44.3,MEDIUM,0
+Database Management Systems,SQL JOIN,85.4,1,13,43,2,51.8,MEDIUM,0
+Operating Systems,Deadlock Prevention,85.7,0,22,73,0,96.0,HIGH,1
+Algorithms & Data Structures,Data Structures,71.9,0,0,62,3,2.4,LOW,0
+Operating Systems,Deadlock Prevention,75.8,3,20,79,1,34.8,LOW,0
+Computer Architecture,Cache Memory,64.3,2,13,77,5,43.2,MEDIUM,1
+Programming & Scripting,Python Functions,86.7,1,10,121,0,30.1,LOW,0
+Database Management Systems,SQL JOIN,83.9,2,1,62,1,3.7,LOW,0
+Operating Systems,Deadlock Prevention,57.5,3,8,74,4,26.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,79.2,3,1,88,2,0.8,LOW,0
+Algorithms & Data Structures,Data Structures,65.2,3,1,83,4,2.2,LOW,0
+Algorithms & Data Structures,Data Structures,36.3,3,0,49,8,3.0,LOW,0
+Computer Architecture,Cache Memory,57.8,0,28,25,2,100.0,HIGH,1
+Computer Architecture,Cache Memory,70.2,2,0,134,4,0.9,LOW,0
+Operating Systems,Deadlock Prevention,61.1,0,0,96,3,0.0,LOW,0
+Database Management Systems,DBMS Normalization,67.8,2,6,90,3,19.4,LOW,0
+Database Management Systems,DBMS Normalization,73.3,0,6,96,1,54.7,MEDIUM,0
+Software Engineering,Object-Oriented Design,55.4,1,1,52,4,6.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,59.1,1,2,85,4,14.0,LOW,0
+Computer Networks,TCP/IP Protocol,68.8,0,45,29,5,100.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,79.4,1,7,50,0,32.0,LOW,0
+Operating Systems,Deadlock Prevention,47.5,2,9,79,3,43.5,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,63.8,1,0,66,2,1.4,LOW,0
+Programming & Scripting,Python Functions,63.1,0,2,109,4,34.0,LOW,0
+Algorithms & Data Structures,Recursion,43.4,0,8,69,4,93.2,HIGH,1
+Algorithms & Data Structures,Data Structures,76.2,1,1,30,3,5.0,LOW,0
+Operating Systems,Deadlock Prevention,46.9,0,12,34,6,99.3,HIGH,1
+Programming & Scripting,Python Functions,55.8,4,20,109,3,37.7,LOW,1
+Database Management Systems,SQL JOIN,68.0,3,5,57,2,14.8,LOW,0
+Algorithms & Data Structures,Data Structures,72.4,3,1,57,2,4.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,57.5,0,3,97,6,52.1,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,69.9,1,1,26,3,8.1,LOW,0
+Algorithms & Data Structures,Data Structures,72.2,1,9,32,3,47.1,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,50.2,2,3,34,5,21.5,LOW,0
+Computer Architecture,Cache Memory,65.8,1,8,82,3,40.6,MEDIUM,0
+Database Management Systems,DBMS Normalization,64.2,4,15,93,4,29.3,LOW,1
+Algorithms & Data Structures,Dynamic Programming,68.3,2,2,65,2,7.4,LOW,0
+Software Engineering,Object-Oriented Design,52.9,3,1,87,5,3.2,LOW,0
+Computer Networks,TCP/IP Protocol,82.3,1,0,104,1,0.0,LOW,0
+Software Engineering,Object-Oriented Design,73.9,0,9,77,3,78.7,HIGH,1
+Algorithms & Data Structures,Data Structures,80.2,2,45,86,2,75.3,HIGH,1
+Software Engineering,Object-Oriented Design,85.5,0,14,63,1,84.7,HIGH,1
+Database Management Systems,SQL JOIN,89.9,3,0,49,2,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,63.1,1,1,47,4,6.8,LOW,0
+Operating Systems,Deadlock Prevention,41.9,2,19,24,8,85.2,HIGH,1
+Database Management Systems,SQL JOIN,37.9,3,6,80,6,29.1,LOW,0
+Software Engineering,Object-Oriented Design,76.0,4,19,89,2,30.6,LOW,0
+Algorithms & Data Structures,Data Structures,100.0,1,6,41,0,20.9,LOW,0
+Database Management Systems,DBMS Normalization,55.8,0,5,82,3,65.5,MEDIUM,0
+Algorithms & Data Structures,Data Structures,69.2,1,13,66,4,57.6,MEDIUM,0
+Operating Systems,Deadlock Prevention,98.9,0,45,41,1,100.0,HIGH,1
+Computer Architecture,Cache Memory,66.2,0,37,45,4,100.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,63.5,3,14,27,4,39.9,LOW,1
+Artificial Intelligence & ML,Machine Learning,86.3,0,27,79,1,98.6,HIGH,1
+Operating Systems,Deadlock Prevention,61.0,4,37,49,4,63.8,MEDIUM,1
+Operating Systems,Deadlock Prevention,70.5,1,3,66,3,16.1,LOW,0
+Algorithms & Data Structures,Data Structures,78.7,0,22,30,0,95.8,HIGH,1
+Programming & Scripting,Python Functions,71.1,2,10,89,3,29.3,LOW,0
+Programming & Scripting,Python Functions,72.6,0,2,75,1,25.7,LOW,0
+Algorithms & Data Structures,Data Structures,82.8,3,2,102,1,2.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,66.7,3,8,48,3,21.6,LOW,0
+Algorithms & Data Structures,Recursion,60.8,0,20,35,3,98.1,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,68.9,1,12,61,3,54.7,MEDIUM,0
+Database Management Systems,SQL JOIN,82.1,1,0,87,3,0.0,LOW,0
+Database Management Systems,DBMS Normalization,87.5,2,7,58,0,13.9,LOW,0
+Algorithms & Data Structures,Dynamic Programming,78.8,1,21,63,1,67.0,MEDIUM,0
+Software Engineering,Object-Oriented Design,72.0,4,6,27,1,14.9,LOW,0
+Computer Networks,TCP/IP Protocol,48.3,1,15,44,4,80.1,HIGH,1
+Algorithms & Data Structures,Recursion,48.2,3,7,100,5,25.6,LOW,1
+Software Engineering,Object-Oriented Design,80.9,2,1,77,3,3.9,LOW,0
+Computer Networks,TCP/IP Protocol,53.8,2,3,76,5,13.3,LOW,0
+Algorithms & Data Structures,Data Structures,80.6,1,7,41,1,27.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,81.7,3,18,29,1,34.9,LOW,0
+Operating Systems,Deadlock Prevention,64.7,1,2,61,4,12.5,LOW,0
+Database Management Systems,SQL JOIN,75.0,0,5,15,1,63.1,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,70.1,3,0,32,3,0.2,LOW,0
+Programming & Scripting,Python Functions,80.2,2,11,84,2,28.0,LOW,0
+Operating Systems,Deadlock Prevention,80.6,1,20,77,3,65.5,MEDIUM,0
+Computer Architecture,Cache Memory,60.3,0,6,59,4,76.7,HIGH,1
+Cybersecurity,Public Key Cryptography,55.5,3,12,45,7,41.3,MEDIUM,1
+Database Management Systems,SQL JOIN,55.3,2,8,93,4,30.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,82.6,2,16,56,0,35.6,LOW,0
+Cybersecurity,Public Key Cryptography,69.3,2,8,104,2,23.9,LOW,0
+Database Management Systems,SQL JOIN,86.3,4,6,58,2,7.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,51.8,1,21,16,5,91.2,HIGH,1
+Database Management Systems,DBMS Normalization,71.3,1,3,51,2,18.5,LOW,0
+Operating Systems,Deadlock Prevention,92.5,0,12,84,0,72.0,HIGH,1
+Programming & Scripting,Python Functions,60.7,3,1,92,4,3.8,LOW,0
+Software Engineering,Object-Oriented Design,72.9,1,7,87,1,31.3,LOW,0
+Algorithms & Data Structures,Data Structures,78.1,2,2,21,3,9.8,LOW,0
+Algorithms & Data Structures,Data Structures,78.9,1,23,87,3,73.8,HIGH,1
+Database Management Systems,DBMS Normalization,66.2,2,33,58,4,75.9,HIGH,1
+Algorithms & Data Structures,Data Structures,72.2,2,6,34,4,22.6,LOW,0
+Database Management Systems,SQL JOIN,52.2,2,5,74,3,22.5,LOW,0
+Database Management Systems,DBMS Normalization,54.9,2,42,78,5,87.8,HIGH,1
+Artificial Intelligence & ML,Machine Learning,65.9,2,21,66,3,57.9,MEDIUM,1
+Database Management Systems,SQL JOIN,81.0,3,17,45,2,33.1,LOW,0
+Database Management Systems,DBMS Normalization,53.1,2,6,78,4,27.1,LOW,0
+Cybersecurity,Public Key Cryptography,73.4,1,24,28,2,79.1,HIGH,1
+Software Engineering,Object-Oriented Design,71.7,1,13,86,3,54.3,MEDIUM,0
+Computer Networks,TCP/IP Protocol,82.6,1,4,49,0,19.5,LOW,0
+Algorithms & Data Structures,Recursion,47.9,2,5,15,3,30.5,LOW,0
+Algorithms & Data Structures,Recursion,60.6,2,2,59,5,10.5,LOW,0
+Computer Networks,TCP/IP Protocol,85.1,2,7,50,0,15.6,LOW,0
+Algorithms & Data Structures,Data Structures,67.8,1,9,15,4,56.6,MEDIUM,0
+Software Engineering,Object-Oriented Design,71.6,4,0,70,2,0.8,LOW,0
+Database Management Systems,SQL JOIN,77.4,2,13,28,2,40.3,MEDIUM,0
+Operating Systems,Deadlock Prevention,80.9,2,3,16,1,10.6,LOW,0
+Software Engineering,Object-Oriented Design,67.9,1,18,74,2,66.3,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,60.9,2,36,61,5,83.4,HIGH,1
+Artificial Intelligence & ML,Machine Learning,85.6,2,2,71,2,5.3,LOW,0
+Operating Systems,Deadlock Prevention,52.7,3,3,40,4,13.7,LOW,0
+Computer Architecture,Cache Memory,75.5,0,6,79,2,59.8,MEDIUM,0
+Cybersecurity,Public Key Cryptography,64.3,0,0,72,4,2.4,LOW,0
+Software Engineering,Object-Oriented Design,67.7,2,8,21,2,33.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,90.6,0,5,48,1,50.7,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,47.3,0,1,75,4,23.4,LOW,0
+Computer Networks,TCP/IP Protocol,59.0,3,13,118,4,32.0,LOW,0
+Operating Systems,Deadlock Prevention,73.2,2,4,83,4,11.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,42.4,5,7,22,6,22.3,LOW,1
+Computer Architecture,Cache Memory,55.0,2,1,77,6,4.8,LOW,0
+Algorithms & Data Structures,Recursion,34.1,0,43,46,6,100.0,HIGH,1
+Algorithms & Data Structures,Data Structures,66.6,3,24,48,3,55.5,MEDIUM,1
+Database Management Systems,DBMS Normalization,53.2,1,1,35,5,10.8,LOW,0
+Software Engineering,Object-Oriented Design,67.7,4,24,82,3,39.0,LOW,1
+Artificial Intelligence & ML,Machine Learning,42.5,2,6,94,8,37.5,LOW,0
+Operating Systems,Deadlock Prevention,92.0,0,2,67,0,22.6,LOW,0
+Programming & Scripting,Python Functions,84.5,1,44,34,2,92.1,HIGH,1
+Computer Networks,TCP/IP Protocol,46.7,2,1,53,5,6.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,63.6,0,0,32,4,0.1,LOW,0
+Cybersecurity,Public Key Cryptography,69.8,1,1,15,1,8.2,LOW,0
+Database Management Systems,SQL JOIN,59.7,0,18,71,3,97.7,HIGH,1
+Software Engineering,Object-Oriented Design,83.3,1,6,98,1,24.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,56.9,2,45,64,4,91.1,HIGH,1
+Database Management Systems,DBMS Normalization,73.5,3,15,31,2,36.7,LOW,0
+Programming & Scripting,Python Functions,62.3,3,15,15,3,41.4,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,73.4,2,2,98,1,7.5,LOW,0
+Computer Architecture,Cache Memory,55.0,2,7,59,3,29.5,LOW,0
+Database Management Systems,DBMS Normalization,76.6,3,11,25,2,28.2,LOW,0
+Computer Architecture,Cache Memory,59.2,2,6,89,4,22.9,LOW,0
+Computer Architecture,Cache Memory,78.4,3,8,40,1,14.4,LOW,0
+Algorithms & Data Structures,Recursion,56.2,2,1,64,4,7.5,LOW,0
+Algorithms & Data Structures,Data Structures,80.0,3,1,94,2,1.3,LOW,0
+Operating Systems,Deadlock Prevention,51.4,1,17,32,4,83.6,HIGH,1
+Software Engineering,Object-Oriented Design,91.1,3,0,15,0,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,71.2,1,44,66,2,91.3,HIGH,1
+Computer Networks,TCP/IP Protocol,78.2,0,41,120,1,100.0,HIGH,1
+Operating Systems,Deadlock Prevention,68.4,4,8,31,2,17.9,LOW,0
+Computer Architecture,Cache Memory,75.1,1,5,54,0,20.3,LOW,0
+Computer Networks,TCP/IP Protocol,65.7,4,13,38,3,27.8,LOW,0
+Algorithms & Data Structures,Data Structures,80.9,3,22,43,1,40.3,MEDIUM,0
+Algorithms & Data Structures,Data Structures,52.9,0,4,66,4,65.3,MEDIUM,0
+Cybersecurity,Public Key Cryptography,74.1,3,2,41,3,5.5,LOW,0
+Artificial Intelligence & ML,Machine Learning,98.3,2,4,90,1,9.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,74.9,1,2,65,3,11.5,LOW,0
+Cybersecurity,Public Key Cryptography,66.2,3,2,36,5,7.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,82.0,1,9,86,3,36.8,LOW,0
+Computer Architecture,Cache Memory,49.0,0,4,29,4,69.1,MEDIUM,0
+Database Management Systems,DBMS Normalization,58.3,0,13,78,3,92.0,HIGH,1
+Algorithms & Data Structures,Recursion,57.3,2,0,131,6,3.0,LOW,0
+Database Management Systems,DBMS Normalization,66.8,2,11,41,2,37.3,LOW,0
+Operating Systems,Deadlock Prevention,83.4,2,18,41,0,43.1,MEDIUM,0
+Database Management Systems,DBMS Normalization,71.8,1,5,43,3,29.5,LOW,0
+Artificial Intelligence & ML,Machine Learning,55.1,2,18,111,4,55.3,MEDIUM,1
+Cybersecurity,Public Key Cryptography,84.5,2,2,15,0,5.1,LOW,0
+Software Engineering,Object-Oriented Design,76.7,1,33,15,1,87.1,HIGH,1
+Programming & Scripting,Python Functions,68.5,1,6,15,3,40.1,MEDIUM,0
+Computer Architecture,Cache Memory,70.6,1,6,49,3,33.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,62.4,1,30,50,3,89.3,HIGH,1
+Operating Systems,Deadlock Prevention,67.6,1,3,54,3,18.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,83.5,1,2,53,2,12.9,LOW,0
+Algorithms & Data Structures,Data Structures,38.2,1,27,84,6,97.8,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,77.0,3,11,49,2,23.9,LOW,0
+Algorithms & Data Structures,Data Structures,55.3,2,7,75,4,30.0,LOW,0
+Computer Networks,TCP/IP Protocol,64.4,0,13,105,4,91.7,HIGH,1
+Database Management Systems,SQL JOIN,85.5,3,9,15,0,21.1,LOW,0
+Database Management Systems,SQL JOIN,55.8,4,22,58,4,50.0,MEDIUM,1
+Programming & Scripting,Python Functions,85.5,0,8,117,1,64.2,MEDIUM,0
+Programming & Scripting,Python Functions,69.3,1,2,76,4,11.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,55.7,1,35,72,6,96.3,HIGH,1
+Algorithms & Data Structures,Recursion,76.0,2,8,57,2,22.9,LOW,0
+Computer Networks,TCP/IP Protocol,61.7,1,2,54,5,14.0,LOW,0
+Algorithms & Data Structures,Data Structures,85.1,1,29,75,0,72.1,HIGH,1
+Database Management Systems,DBMS Normalization,51.1,2,5,65,7,27.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,49.5,1,11,71,5,68.0,MEDIUM,1
+Algorithms & Data Structures,Recursion,67.9,2,12,58,2,36.6,LOW,0
+Software Engineering,Object-Oriented Design,67.1,0,20,67,2,95.5,HIGH,1
+Programming & Scripting,Python Functions,81.9,3,9,51,0,19.1,LOW,0
+Software Engineering,Object-Oriented Design,78.5,1,3,80,2,14.5,LOW,0
+Computer Architecture,Cache Memory,61.9,0,15,51,4,96.4,HIGH,1
+Programming & Scripting,Python Functions,98.5,2,11,50,1,23.8,LOW,0
+Software Engineering,Object-Oriented Design,68.7,0,16,78,2,92.6,HIGH,1
+Operating Systems,Deadlock Prevention,63.7,3,3,74,5,10.7,LOW,0
+Computer Networks,TCP/IP Protocol,64.6,0,17,26,5,97.9,HIGH,1
+Database Management Systems,DBMS Normalization,71.7,3,13,73,3,28.4,LOW,0
+Software Engineering,Object-Oriented Design,54.6,1,5,20,4,39.6,LOW,0
+Software Engineering,Object-Oriented Design,67.9,2,30,57,4,71.1,HIGH,1
+Programming & Scripting,Python Functions,88.5,5,11,73,3,15.1,LOW,0
+Computer Networks,TCP/IP Protocol,80.9,0,14,49,1,88.0,HIGH,1
+Computer Networks,TCP/IP Protocol,72.0,1,10,51,1,42.7,MEDIUM,0
+Computer Networks,TCP/IP Protocol,77.9,2,26,85,3,56.1,MEDIUM,0
+Cybersecurity,Public Key Cryptography,69.8,0,21,92,2,97.2,HIGH,1
+Computer Networks,TCP/IP Protocol,75.7,3,25,77,3,49.7,MEDIUM,0
+Operating Systems,Deadlock Prevention,60.4,3,11,15,4,39.4,LOW,0
+Operating Systems,Deadlock Prevention,67.9,3,12,77,2,27.5,LOW,0
+Database Management Systems,DBMS Normalization,63.8,2,36,15,5,89.4,HIGH,1
+Algorithms & Data Structures,Recursion,56.4,4,0,16,4,0.0,LOW,0
+Software Engineering,Object-Oriented Design,69.3,5,4,40,1,6.7,LOW,0
+Programming & Scripting,Python Functions,60.8,2,9,15,4,42.3,MEDIUM,0
+Algorithms & Data Structures,Recursion,78.6,2,8,43,2,24.0,LOW,0
+Computer Networks,TCP/IP Protocol,64.7,3,9,83,3,24.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,86.6,5,1,58,0,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,76.4,2,3,69,1,10.5,LOW,0
+Computer Architecture,Cache Memory,69.8,2,1,42,2,0.6,LOW,0
+Database Management Systems,SQL JOIN,74.8,2,27,37,0,59.2,MEDIUM,0
+Computer Networks,TCP/IP Protocol,74.5,2,5,72,2,15.5,LOW,0
+Database Management Systems,SQL JOIN,68.4,2,16,51,4,49.7,MEDIUM,1
+Operating Systems,Deadlock Prevention,76.2,2,7,85,2,18.8,LOW,0
+Algorithms & Data Structures,Data Structures,71.8,1,15,31,3,65.8,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,64.6,0,9,90,3,83.0,HIGH,1
+Cybersecurity,Public Key Cryptography,75.8,3,29,73,0,45.4,MEDIUM,0
+Computer Architecture,Cache Memory,64.3,1,8,57,2,41.8,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,49.4,0,12,47,3,98.3,HIGH,1
+Software Engineering,Object-Oriented Design,53.0,2,11,37,3,45.4,MEDIUM,0
+Cybersecurity,Public Key Cryptography,56.7,0,42,63,3,100.0,HIGH,1
+Computer Architecture,Cache Memory,53.6,0,16,49,3,97.7,HIGH,1
+Algorithms & Data Structures,Data Structures,64.3,1,7,89,3,36.6,LOW,0
+Computer Networks,TCP/IP Protocol,70.9,1,4,72,1,20.2,LOW,0
+Algorithms & Data Structures,Recursion,48.0,1,21,63,6,88.9,HIGH,1
+Programming & Scripting,Python Functions,77.9,2,3,22,2,13.1,LOW,0
+Algorithms & Data Structures,Recursion,50.6,1,11,66,2,60.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,52.8,1,18,89,6,80.4,HIGH,1
+Operating Systems,Deadlock Prevention,68.5,2,3,44,3,14.5,LOW,0
+Cybersecurity,Public Key Cryptography,60.1,2,7,62,4,29.1,LOW,0
+Cybersecurity,Public Key Cryptography,83.6,2,5,58,0,12.2,LOW,0
+Operating Systems,Deadlock Prevention,96.0,4,5,27,0,8.0,LOW,0
+Software Engineering,Object-Oriented Design,90.4,3,10,50,2,18.6,LOW,0
+Operating Systems,Deadlock Prevention,76.6,2,31,15,2,73.2,HIGH,1
+Artificial Intelligence & ML,Machine Learning,80.8,0,4,90,3,43.9,MEDIUM,0
+Operating Systems,Deadlock Prevention,71.7,3,45,108,2,64.4,MEDIUM,0
+Algorithms & Data Structures,Data Structures,61.4,3,17,72,5,44.7,MEDIUM,1
+Database Management Systems,DBMS Normalization,59.0,1,15,68,5,69.0,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,74.5,2,10,15,1,35.1,LOW,0
+Database Management Systems,SQL JOIN,80.9,0,0,86,0,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,65.3,1,1,88,4,6.9,LOW,0
+Algorithms & Data Structures,Recursion,65.5,2,5,60,2,18.5,LOW,0
+Algorithms & Data Structures,Recursion,73.3,1,20,71,4,72.2,HIGH,1
+Database Management Systems,SQL JOIN,82.8,3,19,32,2,41.8,MEDIUM,0
+Software Engineering,Object-Oriented Design,65.3,1,4,84,3,21.4,LOW,0
+Software Engineering,Object-Oriented Design,66.4,0,2,16,4,41.9,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,64.1,3,0,64,4,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,65.4,1,22,38,4,81.1,HIGH,1
+Programming & Scripting,Python Functions,88.6,1,39,56,1,82.7,HIGH,1
+Computer Architecture,Cache Memory,77.5,3,13,63,1,24.5,LOW,0
+Software Engineering,Object-Oriented Design,77.4,3,36,61,1,57.5,MEDIUM,0
+Algorithms & Data Structures,Data Structures,98.8,5,1,48,0,1.1,LOW,0
+Computer Networks,TCP/IP Protocol,59.3,2,17,58,4,54.1,MEDIUM,1
+Database Management Systems,DBMS Normalization,61.9,2,7,73,3,26.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,41.7,0,12,82,5,99.8,HIGH,1
+Cybersecurity,Public Key Cryptography,70.7,1,10,50,4,50.3,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,45.7,3,0,63,4,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,70.7,0,15,62,3,93.1,HIGH,1
+Database Management Systems,DBMS Normalization,66.8,5,8,52,2,15.2,LOW,0
+Cybersecurity,Public Key Cryptography,57.7,0,23,39,3,99.8,HIGH,1
+Computer Networks,TCP/IP Protocol,67.7,0,4,43,3,58.0,MEDIUM,0
+Database Management Systems,DBMS Normalization,79.5,2,13,113,3,32.7,LOW,0
+Programming & Scripting,Python Functions,86.2,1,6,78,1,23.3,LOW,0
+Computer Networks,TCP/IP Protocol,74.3,1,0,77,3,2.7,LOW,0
+Operating Systems,Deadlock Prevention,69.2,5,0,66,1,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,79.7,3,4,67,3,9.1,LOW,0
+Cybersecurity,Public Key Cryptography,83.5,4,4,74,2,9.0,LOW,0
+Computer Networks,TCP/IP Protocol,86.8,4,8,91,0,9.5,LOW,0
+Database Management Systems,SQL JOIN,72.3,2,0,15,3,0.0,LOW,0
+Database Management Systems,SQL JOIN,55.3,1,9,65,4,55.0,MEDIUM,0
+Software Engineering,Object-Oriented Design,64.0,5,8,71,5,13.6,LOW,1
+Computer Networks,TCP/IP Protocol,72.9,1,6,69,2,29.3,LOW,0
+Artificial Intelligence & ML,Machine Learning,75.4,1,14,81,3,54.2,MEDIUM,0
+Database Management Systems,SQL JOIN,64.0,1,15,73,4,63.6,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,69.2,2,21,71,2,55.3,MEDIUM,1
+Cybersecurity,Public Key Cryptography,77.1,1,4,24,2,24.0,LOW,0
+Software Engineering,Object-Oriented Design,63.9,1,27,37,3,88.4,HIGH,1
+Computer Networks,TCP/IP Protocol,63.9,1,16,96,1,62.7,MEDIUM,1
+Database Management Systems,SQL JOIN,48.4,3,27,105,4,65.9,MEDIUM,1
+Algorithms & Data Structures,Recursion,67.3,1,36,54,1,92.3,HIGH,1
+Programming & Scripting,Python Functions,53.8,3,1,38,5,4.0,LOW,0
+Computer Architecture,Cache Memory,65.4,3,7,85,2,17.1,LOW,0
+Operating Systems,Deadlock Prevention,61.8,3,2,31,4,8.2,LOW,0
+Programming & Scripting,Python Functions,69.0,3,8,93,2,18.0,LOW,0
+Database Management Systems,DBMS Normalization,60.5,0,17,57,3,97.6,HIGH,1
+Computer Architecture,Cache Memory,60.3,0,6,43,3,73.3,HIGH,1
+Programming & Scripting,Python Functions,93.3,3,6,82,0,7.9,LOW,0
+Computer Networks,TCP/IP Protocol,61.2,0,4,34,4,61.6,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,91.0,0,9,87,0,65.2,MEDIUM,0
+Computer Networks,TCP/IP Protocol,82.4,1,5,20,1,26.7,LOW,0
+Software Engineering,Object-Oriented Design,69.9,2,8,67,3,25.9,LOW,0
+Operating Systems,Deadlock Prevention,64.3,0,19,49,3,99.6,HIGH,1
+Database Management Systems,SQL JOIN,65.3,1,4,75,4,25.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,37.5,1,8,73,7,67.7,MEDIUM,1
+Algorithms & Data Structures,Recursion,63.7,1,14,72,4,65.2,MEDIUM,1
+Algorithms & Data Structures,Recursion,34.2,1,7,97,7,64.4,MEDIUM,1
+Computer Networks,TCP/IP Protocol,66.1,1,24,35,4,85.7,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,67.4,3,45,54,2,72.8,HIGH,1
+Operating Systems,Deadlock Prevention,69.8,1,4,42,4,22.6,LOW,0
+Algorithms & Data Structures,Recursion,77.6,2,3,54,1,8.9,LOW,0
+Computer Networks,TCP/IP Protocol,57.8,0,5,94,4,67.2,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,61.1,3,18,69,4,44.2,MEDIUM,1
+Computer Networks,TCP/IP Protocol,55.0,5,1,62,6,1.6,LOW,0
+Computer Architecture,Cache Memory,50.4,2,0,70,5,3.7,LOW,0
+Programming & Scripting,Python Functions,65.5,2,41,31,2,84.3,HIGH,1
+Artificial Intelligence & ML,Machine Learning,66.9,2,7,39,3,25.1,LOW,0
+Algorithms & Data Structures,Data Structures,80.2,2,11,27,0,29.7,LOW,0
+Cybersecurity,Public Key Cryptography,67.2,2,2,31,4,11.0,LOW,0
+Computer Networks,TCP/IP Protocol,74.1,1,33,45,3,87.8,HIGH,1
+Computer Architecture,Cache Memory,82.5,0,13,50,1,84.9,HIGH,1
+Programming & Scripting,Python Functions,82.1,3,8,68,2,13.8,LOW,0
+Computer Networks,TCP/IP Protocol,82.8,0,2,32,2,29.1,LOW,0
+Algorithms & Data Structures,Recursion,55.4,1,0,35,6,0.0,LOW,0
+Computer Architecture,Cache Memory,88.6,1,4,105,0,15.9,LOW,0
+Database Management Systems,DBMS Normalization,68.1,0,11,80,4,88.8,HIGH,1
+Operating Systems,Deadlock Prevention,66.5,4,10,42,1,20.4,LOW,0
+Cybersecurity,Public Key Cryptography,81.9,2,21,53,5,53.7,MEDIUM,1
+Software Engineering,Object-Oriented Design,67.8,1,0,84,3,0.0,LOW,0
+Software Engineering,Object-Oriented Design,85.2,0,17,59,3,90.8,HIGH,1
+Algorithms & Data Structures,Recursion,83.8,4,16,62,2,24.6,LOW,0
+Programming & Scripting,Python Functions,73.2,1,3,42,5,21.1,LOW,0
+Algorithms & Data Structures,Data Structures,66.2,3,21,64,4,46.4,MEDIUM,1
+Algorithms & Data Structures,Data Structures,54.8,2,33,21,5,85.5,HIGH,1
+Programming & Scripting,Python Functions,81.5,3,25,15,1,46.9,MEDIUM,0
+Computer Networks,TCP/IP Protocol,42.1,2,5,30,3,30.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,63.4,0,1,108,3,17.5,LOW,0
+Computer Architecture,Cache Memory,82.4,0,2,111,0,20.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,57.1,3,10,25,4,34.7,LOW,0
+Algorithms & Data Structures,Recursion,81.9,2,14,15,1,39.7,LOW,0
+Programming & Scripting,Python Functions,100.0,0,34,98,0,99.7,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,67.5,0,5,37,3,65.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,77.9,2,6,68,2,18.2,LOW,0
+Computer Architecture,Cache Memory,71.5,3,20,109,2,39.1,LOW,0
+Programming & Scripting,Python Functions,81.0,2,20,15,1,50.3,MEDIUM,0
+Software Engineering,Object-Oriented Design,72.5,3,27,40,2,53.8,MEDIUM,0
+Computer Networks,TCP/IP Protocol,80.9,2,45,72,2,70.6,HIGH,1
+Artificial Intelligence & ML,Machine Learning,44.0,1,5,77,5,41.7,MEDIUM,0
+Database Management Systems,DBMS Normalization,90.0,2,14,52,0,34.3,LOW,0
+Cybersecurity,Public Key Cryptography,59.0,0,0,66,2,2.7,LOW,0
+Computer Architecture,Cache Memory,77.0,3,8,82,2,15.3,LOW,0
+Cybersecurity,Public Key Cryptography,59.6,0,26,74,4,100.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,45.5,3,22,115,7,64.4,MEDIUM,1
+Cybersecurity,Public Key Cryptography,92.4,1,2,53,0,7.0,LOW,0
+Software Engineering,Object-Oriented Design,87.2,2,10,84,1,21.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,76.3,1,14,76,2,52.7,MEDIUM,0
+Algorithms & Data Structures,Recursion,81.4,1,3,63,3,15.7,LOW,0
+Computer Architecture,Cache Memory,81.5,3,17,75,1,31.9,LOW,0
+Cybersecurity,Public Key Cryptography,66.5,1,6,18,4,41.5,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,50.7,2,15,50,7,62.4,MEDIUM,1
+Database Management Systems,SQL JOIN,66.2,2,0,78,4,0.0,LOW,0
+Computer Architecture,Cache Memory,67.7,2,4,54,3,15.0,LOW,0
+Software Engineering,Object-Oriented Design,90.7,2,4,43,0,11.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,55.0,0,8,91,2,79.3,HIGH,1
+Programming & Scripting,Python Functions,79.4,3,7,60,1,16.7,LOW,0
+Database Management Systems,DBMS Normalization,80.8,1,5,65,3,25.8,LOW,0
+Algorithms & Data Structures,Data Structures,84.2,2,10,75,1,23.4,LOW,0
+Database Management Systems,SQL JOIN,84.5,0,31,50,1,99.1,HIGH,1
+Software Engineering,Object-Oriented Design,88.0,1,2,97,2,11.0,LOW,0
+Operating Systems,Deadlock Prevention,63.7,2,21,110,4,58.9,MEDIUM,1
+Software Engineering,Object-Oriented Design,49.0,2,28,15,5,89.3,HIGH,1
+Database Management Systems,SQL JOIN,50.8,4,10,75,3,26.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,63.5,1,29,64,2,86.6,HIGH,1
+Software Engineering,Object-Oriented Design,80.5,4,2,50,1,5.0,LOW,0
+Computer Networks,TCP/IP Protocol,75.6,5,7,82,2,9.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,83.2,4,4,31,3,8.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,53.3,1,3,40,3,23.3,LOW,0
+Operating Systems,Deadlock Prevention,76.0,0,0,25,2,1.6,LOW,0
+Database Management Systems,DBMS Normalization,61.2,0,19,65,3,96.8,HIGH,1
+Operating Systems,Deadlock Prevention,44.0,2,19,55,6,73.6,HIGH,1
+Operating Systems,Deadlock Prevention,54.9,0,2,28,4,45.2,MEDIUM,0
+Computer Architecture,Cache Memory,52.5,2,10,15,6,54.7,MEDIUM,1
+Computer Architecture,Cache Memory,73.0,3,45,15,2,78.2,HIGH,1
+Software Engineering,Object-Oriented Design,41.8,2,9,115,7,49.0,MEDIUM,1
+Computer Networks,TCP/IP Protocol,68.7,1,7,89,2,33.9,LOW,0
+Algorithms & Data Structures,Recursion,65.1,2,8,97,3,27.9,LOW,0
+Cybersecurity,Public Key Cryptography,41.7,2,1,84,4,6.8,LOW,0
+Programming & Scripting,Python Functions,69.6,3,4,44,2,11.0,LOW,0
+Programming & Scripting,Python Functions,93.6,2,4,35,0,7.9,LOW,0
+Database Management Systems,DBMS Normalization,56.2,0,24,35,5,100.0,HIGH,1
+Algorithms & Data Structures,Recursion,62.7,1,1,26,4,8.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,49.7,1,28,41,3,90.4,HIGH,1
+Computer Networks,TCP/IP Protocol,83.5,3,8,102,2,15.1,LOW,0
+Database Management Systems,SQL JOIN,87.5,0,0,49,0,0.0,LOW,0
+Operating Systems,Deadlock Prevention,78.0,1,17,28,2,64.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,54.4,1,7,79,4,44.2,MEDIUM,0
+Operating Systems,Deadlock Prevention,58.3,1,19,44,5,80.9,HIGH,1
+Software Engineering,Object-Oriented Design,59.9,2,23,76,2,60.2,MEDIUM,1
+Programming & Scripting,Python Functions,97.4,1,5,63,0,18.1,LOW,0
+Cybersecurity,Public Key Cryptography,91.0,0,4,90,2,41.8,MEDIUM,0
+Database Management Systems,DBMS Normalization,55.5,1,39,86,5,98.4,HIGH,1
+Programming & Scripting,Python Functions,63.4,0,7,24,3,79.8,HIGH,1
+Operating Systems,Deadlock Prevention,73.2,4,7,60,2,12.2,LOW,0
+Operating Systems,Deadlock Prevention,54.7,5,7,68,3,14.6,LOW,0
+Artificial Intelligence & ML,Machine Learning,84.1,3,10,81,0,19.9,LOW,0
+Database Management Systems,SQL JOIN,67.3,3,4,86,2,9.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,61.9,1,6,46,4,40.7,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,72.6,0,15,63,4,96.5,HIGH,1
+Computer Architecture,Cache Memory,79.7,1,15,62,2,55.2,MEDIUM,0
+Cybersecurity,Public Key Cryptography,69.8,2,6,90,3,19.6,LOW,0
+Operating Systems,Deadlock Prevention,75.0,0,10,74,1,77.9,HIGH,1
+Artificial Intelligence & ML,Machine Learning,88.1,0,12,76,0,76.9,HIGH,1
+Computer Architecture,Cache Memory,76.7,2,3,82,3,9.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,61.0,1,0,72,4,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,47.9,2,27,66,5,81.5,HIGH,1
+Programming & Scripting,Python Functions,60.8,3,4,20,2,9.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,51.6,0,10,67,5,94.5,HIGH,1
+Algorithms & Data Structures,Data Structures,62.8,1,11,66,3,54.6,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,74.3,5,9,32,2,15.1,LOW,0
+Cybersecurity,Public Key Cryptography,72.4,4,13,34,2,24.0,LOW,0
+Database Management Systems,DBMS Normalization,72.4,0,4,64,3,50.4,MEDIUM,0
+Database Management Systems,SQL JOIN,68.5,1,13,38,2,59.0,MEDIUM,0
+Database Management Systems,DBMS Normalization,61.2,4,2,61,4,2.8,LOW,0
+Database Management Systems,SQL JOIN,52.6,2,15,69,5,57.7,MEDIUM,1
+Computer Networks,TCP/IP Protocol,65.8,1,0,52,3,2.0,LOW,0
+Database Management Systems,SQL JOIN,68.4,3,9,67,3,23.9,LOW,0
+Database Management Systems,DBMS Normalization,67.1,1,3,104,1,15.8,LOW,0
+Computer Architecture,Cache Memory,44.2,0,3,81,5,61.2,MEDIUM,0
+Computer Networks,TCP/IP Protocol,78.2,3,6,49,1,11.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,62.9,2,13,50,4,43.9,MEDIUM,0
+Algorithms & Data Structures,Data Structures,75.6,1,2,15,2,11.7,LOW,0
+Computer Networks,TCP/IP Protocol,80.8,2,4,84,1,9.4,LOW,0
+Computer Architecture,Cache Memory,63.0,3,31,45,3,63.5,MEDIUM,1
+Software Engineering,Object-Oriented Design,72.8,3,15,59,1,29.4,LOW,0
+Computer Architecture,Cache Memory,45.4,5,9,101,6,21.5,LOW,1
+Operating Systems,Deadlock Prevention,65.8,2,0,81,4,0.0,LOW,0
+Algorithms & Data Structures,Recursion,55.4,1,1,30,4,8.5,LOW,0
+Algorithms & Data Structures,Data Structures,31.9,1,6,49,5,63.2,MEDIUM,0
+Computer Architecture,Cache Memory,59.2,4,9,33,3,24.7,LOW,0
+Database Management Systems,SQL JOIN,94.4,0,0,35,2,0.0,LOW,0
+Software Engineering,Object-Oriented Design,57.8,4,27,81,3,48.0,MEDIUM,1
+Programming & Scripting,Python Functions,88.7,3,1,69,0,2.0,LOW,0
+Algorithms & Data Structures,Data Structures,76.0,1,13,40,2,54.1,MEDIUM,0
+Computer Architecture,Cache Memory,71.1,0,2,15,4,37.6,LOW,0
+Algorithms & Data Structures,Data Structures,64.4,1,11,79,2,47.5,MEDIUM,0
+Cybersecurity,Public Key Cryptography,69.0,2,0,118,1,0.0,LOW,0
+Software Engineering,Object-Oriented Design,94.0,0,20,68,1,90.1,HIGH,1
+Database Management Systems,SQL JOIN,76.0,0,4,129,3,44.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,82.3,0,0,79,2,0.0,LOW,0
+Database Management Systems,DBMS Normalization,58.6,5,2,69,2,6.4,LOW,0
+Computer Networks,TCP/IP Protocol,68.2,0,3,59,3,43.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,80.0,1,12,85,1,45.5,MEDIUM,0
+Cybersecurity,Public Key Cryptography,53.7,0,5,69,6,74.6,HIGH,1
+Operating Systems,Deadlock Prevention,77.1,1,1,53,1,6.8,LOW,0
+Database Management Systems,DBMS Normalization,46.4,3,11,84,4,37.8,LOW,0
+Software Engineering,Object-Oriented Design,64.5,1,0,49,4,0.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,36.3,0,1,79,5,32.3,LOW,0
+Database Management Systems,DBMS Normalization,49.6,1,26,85,4,90.7,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,79.2,1,13,66,1,44.5,MEDIUM,0
+Cybersecurity,Public Key Cryptography,68.5,2,24,67,2,60.5,MEDIUM,1
+Algorithms & Data Structures,Recursion,86.3,2,4,33,1,10.5,LOW,0
+Programming & Scripting,Python Functions,67.2,2,3,69,3,13.1,LOW,0
+Programming & Scripting,Python Functions,87.2,0,0,100,0,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,61.4,1,9,79,2,45.5,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,76.5,0,0,124,2,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,70.4,3,0,24,5,0.0,LOW,0
+Database Management Systems,DBMS Normalization,79.0,4,19,16,3,37.7,LOW,0
+Operating Systems,Deadlock Prevention,59.8,4,9,92,4,20.2,LOW,0
+Computer Networks,TCP/IP Protocol,65.6,5,11,84,3,18.6,LOW,0
+Computer Architecture,Cache Memory,76.7,1,1,56,2,5.6,LOW,0
+Computer Architecture,Cache Memory,66.0,0,2,97,3,29.2,LOW,0
+Programming & Scripting,Python Functions,50.7,1,1,40,4,11.1,LOW,0
+Computer Architecture,Cache Memory,87.6,1,6,101,0,19.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,67.1,0,7,63,4,78.1,HIGH,1
+Artificial Intelligence & ML,Machine Learning,63.2,0,13,80,3,91.5,HIGH,1
+Artificial Intelligence & ML,Machine Learning,69.5,2,24,40,1,61.6,MEDIUM,1
+Programming & Scripting,Python Functions,81.0,2,10,15,1,31.8,LOW,0
+Programming & Scripting,Python Functions,74.6,2,1,27,3,4.6,LOW,0
+Artificial Intelligence & ML,Machine Learning,97.9,3,18,48,0,27.2,LOW,0
+Algorithms & Data Structures,Recursion,51.7,2,19,15,2,69.6,MEDIUM,1
+Algorithms & Data Structures,Data Structures,74.9,2,5,46,3,15.0,LOW,0
+Algorithms & Data Structures,Data Structures,95.6,1,0,36,1,0.3,LOW,0
+Cybersecurity,Public Key Cryptography,73.7,3,2,66,1,4.2,LOW,0
+Database Management Systems,DBMS Normalization,81.9,2,20,44,3,50.9,MEDIUM,0
+Computer Networks,TCP/IP Protocol,70.9,1,0,63,2,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,70.3,3,8,42,3,19.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,46.1,0,2,54,5,47.1,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,30.3,1,21,117,7,95.0,HIGH,1
+Algorithms & Data Structures,Data Structures,70.3,2,45,47,2,81.1,HIGH,1
+Algorithms & Data Structures,Data Structures,97.0,0,35,76,0,99.1,HIGH,1
+Computer Networks,TCP/IP Protocol,80.7,2,2,80,2,5.3,LOW,0
+Algorithms & Data Structures,Data Structures,82.4,0,0,15,3,2.1,LOW,0
+Software Engineering,Object-Oriented Design,68.8,2,10,100,3,30.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,43.8,0,2,44,6,53.5,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,57.7,3,6,38,5,23.4,LOW,0
+Programming & Scripting,Python Functions,78.1,1,6,61,2,27.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,54.0,2,5,83,4,22.2,LOW,0
+Algorithms & Data Structures,Recursion,57.3,2,11,118,3,37.3,LOW,0
+Cybersecurity,Public Key Cryptography,56.4,0,2,105,4,33.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,27.7,1,10,45,6,87.4,HIGH,1
+Computer Networks,TCP/IP Protocol,64.3,1,0,31,3,1.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,66.2,1,14,100,4,60.1,MEDIUM,1
+Computer Architecture,Cache Memory,53.6,1,4,61,3,29.5,LOW,0
+Computer Architecture,Cache Memory,67.9,1,15,53,3,63.2,MEDIUM,1
+Operating Systems,Deadlock Prevention,71.6,0,0,31,2,2.1,LOW,0
+Operating Systems,Deadlock Prevention,81.4,0,0,61,2,1.6,LOW,0
+Computer Networks,TCP/IP Protocol,85.6,3,11,18,0,22.2,LOW,0
+Computer Architecture,Cache Memory,60.4,0,3,37,4,49.5,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,59.4,3,2,63,5,8.0,LOW,0
+Computer Networks,TCP/IP Protocol,63.3,1,20,34,4,81.7,HIGH,1
+Database Management Systems,DBMS Normalization,55.9,2,14,26,5,59.1,MEDIUM,1
+Database Management Systems,SQL JOIN,61.5,0,12,78,3,90.9,HIGH,1
+Algorithms & Data Structures,Data Structures,46.1,4,0,30,7,0.2,LOW,0
+Cybersecurity,Public Key Cryptography,76.2,1,18,65,3,66.2,MEDIUM,0
+Database Management Systems,SQL JOIN,67.1,0,40,55,5,98.4,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,36.2,1,12,61,5,82.4,HIGH,1
+Software Engineering,Object-Oriented Design,75.0,4,20,53,3,34.5,LOW,0
+Cybersecurity,Public Key Cryptography,49.3,0,7,27,5,89.9,HIGH,1
+Cybersecurity,Public Key Cryptography,64.2,2,31,130,4,70.3,HIGH,1
+Database Management Systems,DBMS Normalization,72.9,4,13,36,2,21.5,LOW,0
+Operating Systems,Deadlock Prevention,59.1,1,0,37,3,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,84.0,3,34,81,2,50.0,MEDIUM,0
+Computer Networks,TCP/IP Protocol,72.7,0,12,64,4,91.0,HIGH,1
+Operating Systems,Deadlock Prevention,68.1,0,20,58,4,100.0,HIGH,1
+Database Management Systems,DBMS Normalization,44.5,1,18,79,5,86.5,HIGH,1
+Algorithms & Data Structures,Recursion,54.3,2,4,48,4,19.4,LOW,0
+Software Engineering,Object-Oriented Design,88.7,1,3,100,1,12.2,LOW,0
+Operating Systems,Deadlock Prevention,69.7,5,29,69,3,37.0,LOW,1
+Database Management Systems,SQL JOIN,70.5,0,1,24,2,18.5,LOW,0
+Software Engineering,Object-Oriented Design,72.5,2,10,57,1,26.4,LOW,0
+Algorithms & Data Structures,Data Structures,75.3,0,3,84,3,39.5,LOW,0
+Algorithms & Data Structures,Recursion,64.5,4,5,60,2,10.0,LOW,0
+Computer Networks,TCP/IP Protocol,81.3,1,20,140,2,60.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,68.7,1,1,64,1,6.0,LOW,0
+Software Engineering,Object-Oriented Design,86.2,1,16,88,2,50.8,MEDIUM,0
+Operating Systems,Deadlock Prevention,67.5,3,5,47,5,14.3,LOW,0
+Computer Architecture,Cache Memory,71.9,2,0,72,2,0.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,66.1,3,3,59,3,8.5,LOW,0
+Database Management Systems,DBMS Normalization,61.7,2,23,78,4,63.6,MEDIUM,1
+Operating Systems,Deadlock Prevention,62.1,3,0,88,2,0.0,LOW,0
+Operating Systems,Deadlock Prevention,51.5,1,0,64,4,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,71.8,3,4,107,4,7.9,LOW,0
+Operating Systems,Deadlock Prevention,73.0,0,0,35,3,2.0,LOW,0
+Algorithms & Data Structures,Data Structures,68.5,2,1,23,2,0.2,LOW,0
+Computer Architecture,Cache Memory,88.3,4,28,61,0,32.5,LOW,0
+Database Management Systems,SQL JOIN,54.2,2,2,15,3,12.9,LOW,0
+Algorithms & Data Structures,Recursion,83.3,2,12,60,1,28.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,60.2,0,36,78,3,98.7,HIGH,1
+Software Engineering,Object-Oriented Design,69.9,0,5,56,2,59.6,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,56.3,1,17,125,6,76.7,HIGH,1
+Algorithms & Data Structures,Recursion,68.1,3,0,84,2,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,55.8,2,20,48,3,63.6,MEDIUM,1
+Computer Architecture,Cache Memory,68.8,2,32,66,4,76.4,HIGH,1
+Software Engineering,Object-Oriented Design,63.3,1,7,77,4,35.7,LOW,0
+Computer Networks,TCP/IP Protocol,57.9,0,11,92,3,87.9,HIGH,1
+Operating Systems,Deadlock Prevention,63.0,0,29,37,3,99.5,HIGH,1
+Operating Systems,Deadlock Prevention,75.1,0,40,54,3,98.7,HIGH,1
+Algorithms & Data Structures,Data Structures,47.2,0,25,47,4,100.0,HIGH,1
+Database Management Systems,SQL JOIN,75.0,0,0,55,5,0.1,LOW,0
+Software Engineering,Object-Oriented Design,73.0,1,2,50,4,12.2,LOW,0
+Cybersecurity,Public Key Cryptography,83.3,0,29,71,0,98.5,HIGH,1
+Cybersecurity,Public Key Cryptography,61.9,1,22,89,5,79.6,HIGH,1
+Algorithms & Data Structures,Data Structures,48.1,2,0,89,5,2.4,LOW,0
+Computer Networks,TCP/IP Protocol,94.0,1,16,33,1,51.4,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,65.8,0,4,105,3,53.5,MEDIUM,0
+Programming & Scripting,Python Functions,76.4,1,27,75,4,79.8,HIGH,1
+Operating Systems,Deadlock Prevention,83.8,2,6,94,0,12.6,LOW,0
+Algorithms & Data Structures,Recursion,66.9,0,15,94,5,95.7,HIGH,1
+Database Management Systems,SQL JOIN,69.0,1,33,90,2,90.6,HIGH,1
+Database Management Systems,DBMS Normalization,62.6,3,10,38,3,25.2,LOW,0
+Programming & Scripting,Python Functions,88.6,0,17,49,0,89.7,HIGH,1
+Programming & Scripting,Python Functions,84.2,2,12,36,1,30.9,LOW,0
+Algorithms & Data Structures,Data Structures,78.6,2,31,74,1,62.4,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,66.2,2,3,64,3,10.4,LOW,0
+Programming & Scripting,Python Functions,68.5,0,14,59,3,93.4,HIGH,1
+Database Management Systems,SQL JOIN,76.9,3,10,65,2,19.5,LOW,0
+Computer Networks,TCP/IP Protocol,69.1,2,4,130,1,11.9,LOW,0
+Database Management Systems,DBMS Normalization,78.0,1,8,39,2,38.6,LOW,0
+Artificial Intelligence & ML,Machine Learning,42.7,4,30,81,3,64.4,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,70.4,1,22,63,2,73.7,HIGH,1
+Programming & Scripting,Python Functions,100.0,1,7,70,0,22.8,LOW,0
+Computer Networks,TCP/IP Protocol,87.8,0,3,55,0,33.8,LOW,0
+Computer Architecture,Cache Memory,55.1,0,0,65,4,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,64.3,1,11,52,3,56.0,MEDIUM,0
+Database Management Systems,SQL JOIN,56.2,0,5,28,4,74.8,HIGH,1
+Software Engineering,Object-Oriented Design,77.3,2,4,89,3,12.3,LOW,0
+Database Management Systems,SQL JOIN,57.3,3,3,15,5,13.1,LOW,0
+Algorithms & Data Structures,Data Structures,53.6,0,4,64,4,61.4,MEDIUM,0
+Computer Architecture,Cache Memory,55.7,0,39,60,6,97.5,HIGH,1
+Database Management Systems,SQL JOIN,66.9,0,16,86,3,95.2,HIGH,1
+Algorithms & Data Structures,Data Structures,77.7,1,4,35,2,23.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,71.8,1,2,91,2,12.9,LOW,0
+Software Engineering,Object-Oriented Design,79.0,5,7,63,1,7.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,56.9,0,17,51,6,96.1,HIGH,1
+Algorithms & Data Structures,Data Structures,50.0,0,8,34,6,91.2,HIGH,1
+Cybersecurity,Public Key Cryptography,66.6,4,16,64,3,30.9,LOW,1
+Software Engineering,Object-Oriented Design,73.4,1,14,66,3,55.9,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,57.2,1,2,15,4,18.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,77.7,1,24,46,1,71.7,HIGH,1
+Computer Networks,TCP/IP Protocol,68.4,0,3,131,3,38.6,LOW,0
+Database Management Systems,DBMS Normalization,63.9,0,5,15,3,72.7,HIGH,1
+Programming & Scripting,Python Functions,100.0,0,4,82,0,31.9,LOW,0
+Algorithms & Data Structures,Dynamic Programming,58.2,1,45,62,4,93.3,HIGH,1
+Operating Systems,Deadlock Prevention,40.7,2,15,45,6,70.8,HIGH,1
+Cybersecurity,Public Key Cryptography,90.0,2,23,55,1,47.6,MEDIUM,0
+Computer Architecture,Cache Memory,70.8,0,42,95,1,100.0,HIGH,1
+Database Management Systems,SQL JOIN,78.1,2,2,87,4,6.7,LOW,0
+Programming & Scripting,Python Functions,57.4,0,4,55,4,62.7,MEDIUM,0
+Computer Architecture,Cache Memory,42.1,0,7,45,5,90.2,HIGH,1
+Programming & Scripting,Python Functions,63.6,5,12,61,3,21.0,LOW,0
+Algorithms & Data Structures,Recursion,58.3,1,11,70,3,56.3,MEDIUM,0
+Database Management Systems,DBMS Normalization,54.5,2,10,64,4,38.1,LOW,0
+Computer Networks,TCP/IP Protocol,68.3,2,31,80,3,69.8,MEDIUM,1
+Database Management Systems,DBMS Normalization,79.7,1,7,63,2,30.8,LOW,0
+Programming & Scripting,Python Functions,78.9,0,2,42,2,24.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,60.8,2,5,90,3,16.9,LOW,0
+Computer Networks,TCP/IP Protocol,68.1,1,7,60,4,39.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,67.7,0,0,51,2,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,73.3,2,5,60,2,16.9,LOW,0
+Algorithms & Data Structures,Recursion,66.8,3,4,15,2,14.2,LOW,0
+Algorithms & Data Structures,Recursion,57.3,0,2,48,5,40.6,MEDIUM,0
+Software Engineering,Object-Oriented Design,87.5,3,3,96,2,5.5,LOW,0
+Database Management Systems,SQL JOIN,62.5,1,6,53,3,36.6,LOW,0
+Programming & Scripting,Python Functions,87.4,5,7,51,1,5.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,60.9,1,1,50,3,7.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,60.6,1,2,15,2,13.5,LOW,0
+Cybersecurity,Public Key Cryptography,84.0,2,1,87,1,3.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,89.3,3,6,34,1,12.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,61.0,2,9,28,3,35.9,LOW,0
+Algorithms & Data Structures,Recursion,76.3,2,0,37,1,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,60.2,0,4,80,4,55.1,MEDIUM,0
+Operating Systems,Deadlock Prevention,71.8,0,12,49,2,87.3,HIGH,1
+Algorithms & Data Structures,Recursion,42.1,2,17,34,7,76.5,HIGH,1
+Programming & Scripting,Python Functions,92.3,1,6,129,2,18.6,LOW,0
+Programming & Scripting,Python Functions,50.7,2,26,51,7,84.0,HIGH,1
+Database Management Systems,SQL JOIN,66.6,1,4,58,3,24.0,LOW,0
+Computer Networks,TCP/IP Protocol,48.8,1,2,73,6,16.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,76.1,0,12,79,2,86.1,HIGH,1
+Database Management Systems,DBMS Normalization,77.6,1,20,42,0,65.7,MEDIUM,0
+Computer Architecture,Cache Memory,64.2,2,8,54,5,31.9,LOW,1
+Software Engineering,Object-Oriented Design,73.2,0,16,83,1,92.8,HIGH,1
+Software Engineering,Object-Oriented Design,71.1,4,1,18,4,2.1,LOW,0
+Algorithms & Data Structures,Data Structures,76.4,0,15,82,3,88.8,HIGH,1
+Programming & Scripting,Python Functions,59.6,3,11,15,2,34.2,LOW,0
+Database Management Systems,SQL JOIN,89.6,0,12,96,0,74.6,HIGH,1
+Programming & Scripting,Python Functions,93.1,3,7,69,0,9.2,LOW,0
+Algorithms & Data Structures,Data Structures,65.1,1,13,15,4,71.4,HIGH,1
+Cybersecurity,Public Key Cryptography,66.8,2,1,46,3,4.7,LOW,0
+Database Management Systems,SQL JOIN,85.2,1,6,74,1,21.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,75.6,0,22,79,0,94.4,HIGH,1
+Computer Networks,TCP/IP Protocol,74.9,2,2,51,2,6.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,66.7,0,8,75,3,77.3,HIGH,1
+Algorithms & Data Structures,Data Structures,54.7,2,3,22,5,20.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,70.6,2,4,68,1,14.4,LOW,0
+Computer Networks,TCP/IP Protocol,57.4,0,20,73,6,100.0,HIGH,1
+Database Management Systems,SQL JOIN,75.0,3,13,44,3,29.9,LOW,0
+Database Management Systems,DBMS Normalization,49.0,4,0,89,4,0.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,55.0,1,29,41,4,92.6,HIGH,1
+Programming & Scripting,Python Functions,86.1,1,27,38,0,74.6,HIGH,1
+Algorithms & Data Structures,Recursion,54.0,1,6,90,3,35.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,59.8,1,25,95,4,81.9,HIGH,1
+Database Management Systems,DBMS Normalization,92.0,0,8,73,0,60.7,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,79.2,2,8,15,2,27.0,LOW,0
+Operating Systems,Deadlock Prevention,54.1,0,2,75,6,39.5,LOW,0
+Artificial Intelligence & ML,Machine Learning,59.1,0,0,40,4,0.0,LOW,0
+Programming & Scripting,Python Functions,84.0,2,45,35,2,77.1,HIGH,1
+Programming & Scripting,Python Functions,84.1,3,7,49,0,13.4,LOW,0
+Cybersecurity,Public Key Cryptography,82.8,4,33,38,1,44.6,MEDIUM,0
+Computer Networks,TCP/IP Protocol,66.1,3,3,124,2,5.5,LOW,0
+Computer Architecture,Cache Memory,66.8,2,1,51,2,4.9,LOW,0
+Programming & Scripting,Python Functions,98.7,0,0,15,0,0.7,LOW,0
+Computer Architecture,Cache Memory,65.9,2,3,39,3,12.3,LOW,0
+Algorithms & Data Structures,Data Structures,61.9,1,20,51,3,77.3,HIGH,1
+Computer Architecture,Cache Memory,48.9,2,14,15,5,65.6,MEDIUM,1
+Cybersecurity,Public Key Cryptography,60.0,1,7,81,4,39.7,LOW,0
+Operating Systems,Deadlock Prevention,62.9,2,0,29,4,0.0,LOW,0
+Programming & Scripting,Python Functions,95.0,1,19,56,1,56.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,51.8,4,2,83,4,5.8,LOW,0
+Cybersecurity,Public Key Cryptography,64.4,0,15,73,3,91.6,HIGH,1
+Computer Networks,TCP/IP Protocol,84.5,1,0,94,1,0.2,LOW,0
+Computer Architecture,Cache Memory,81.1,0,16,15,1,95.5,HIGH,1
+Algorithms & Data Structures,Data Structures,58.2,3,10,81,3,26.2,LOW,0
+Cybersecurity,Public Key Cryptography,70.6,2,16,39,3,47.8,MEDIUM,0
+Algorithms & Data Structures,Recursion,45.7,2,5,58,5,28.6,LOW,0
+Algorithms & Data Structures,Recursion,59.3,3,28,40,5,68.5,MEDIUM,1
+Algorithms & Data Structures,Recursion,43.5,4,4,53,5,15.7,LOW,0
+Programming & Scripting,Python Functions,87.7,1,1,67,1,5.6,LOW,0
+Computer Architecture,Cache Memory,58.9,0,6,79,4,74.0,HIGH,1
+Database Management Systems,SQL JOIN,68.5,0,23,33,4,97.2,HIGH,1
+Programming & Scripting,Python Functions,83.7,1,15,30,2,59.4,MEDIUM,0
+Database Management Systems,SQL JOIN,72.6,0,6,33,3,67.3,MEDIUM,0
+Software Engineering,Object-Oriented Design,61.4,1,3,78,2,17.5,LOW,0
+Software Engineering,Object-Oriented Design,64.5,2,4,52,3,17.5,LOW,0
+Programming & Scripting,Python Functions,94.1,0,1,82,1,11.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,77.1,1,35,76,3,84.9,HIGH,1
+Database Management Systems,DBMS Normalization,70.2,2,5,43,3,17.7,LOW,0
+Database Management Systems,SQL JOIN,79.7,3,4,44,2,7.6,LOW,0
+Algorithms & Data Structures,Recursion,55.7,5,9,17,2,21.6,LOW,0
+Operating Systems,Deadlock Prevention,78.3,2,20,63,2,47.4,MEDIUM,0
+Database Management Systems,DBMS Normalization,56.8,2,8,59,4,35.6,LOW,0
+Computer Networks,TCP/IP Protocol,74.3,3,2,96,1,4.6,LOW,0
+Programming & Scripting,Python Functions,67.2,2,3,60,3,12.2,LOW,0
+Algorithms & Data Structures,Data Structures,77.8,2,13,71,1,34.1,LOW,0
+Computer Architecture,Cache Memory,64.8,3,1,48,3,3.5,LOW,0
+Cybersecurity,Public Key Cryptography,84.3,1,12,43,2,45.9,MEDIUM,0
+Operating Systems,Deadlock Prevention,62.8,1,0,94,3,0.0,LOW,0
+Computer Architecture,Cache Memory,81.3,0,8,82,2,68.2,MEDIUM,0
+Database Management Systems,DBMS Normalization,84.5,1,19,70,1,58.6,MEDIUM,0
+Operating Systems,Deadlock Prevention,46.9,1,10,32,6,70.3,HIGH,1
+Algorithms & Data Structures,Data Structures,100.0,5,17,94,0,14.9,LOW,0
+Algorithms & Data Structures,Recursion,63.8,2,9,56,3,29.1,LOW,0
+Database Management Systems,SQL JOIN,56.6,0,8,33,5,88.1,HIGH,1
+Computer Networks,TCP/IP Protocol,90.9,1,9,48,1,32.9,LOW,0
+Computer Architecture,Cache Memory,75.1,0,20,86,1,94.3,HIGH,1
+Computer Architecture,Cache Memory,69.7,1,1,15,3,6.4,LOW,0
+Software Engineering,Object-Oriented Design,83.7,2,3,54,2,10.9,LOW,0
+Operating Systems,Deadlock Prevention,80.2,0,1,26,2,17.2,LOW,0
+Database Management Systems,DBMS Normalization,59.6,2,13,69,4,45.2,MEDIUM,0
+Software Engineering,Object-Oriented Design,72.3,4,12,35,2,25.3,LOW,0
+Operating Systems,Deadlock Prevention,73.1,0,0,46,3,0.0,LOW,0
+Programming & Scripting,Python Functions,88.8,0,21,86,0,90.4,HIGH,1
+Database Management Systems,SQL JOIN,79.4,0,7,69,2,63.2,MEDIUM,0
+Algorithms & Data Structures,Data Structures,62.8,3,8,64,6,26.2,LOW,1
+Database Management Systems,DBMS Normalization,43.1,2,8,81,4,40.0,MEDIUM,0
+Cybersecurity,Public Key Cryptography,59.6,1,1,53,4,7.7,LOW,0
+Operating Systems,Deadlock Prevention,71.1,0,3,70,2,40.5,MEDIUM,0
+Cybersecurity,Public Key Cryptography,69.6,1,17,87,3,65.3,MEDIUM,1
+Database Management Systems,SQL JOIN,80.9,4,14,89,1,19.1,LOW,0
+Operating Systems,Deadlock Prevention,51.0,0,19,19,4,100.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,65.4,0,45,36,3,100.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,59.6,2,5,59,3,17.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,63.2,3,16,34,2,41.3,MEDIUM,1
+Computer Architecture,Cache Memory,80.3,1,4,63,1,16.8,LOW,0
+Programming & Scripting,Python Functions,97.4,3,2,91,0,5.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,63.4,4,33,84,5,57.6,MEDIUM,1
+Algorithms & Data Structures,Recursion,72.0,2,22,96,4,55.1,MEDIUM,0
+Software Engineering,Object-Oriented Design,72.8,1,1,42,2,4.7,LOW,0
+Computer Architecture,Cache Memory,53.1,1,36,55,5,96.1,HIGH,1
+Computer Networks,TCP/IP Protocol,85.4,2,5,26,1,15.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,70.6,0,5,139,4,56.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,91.1,1,3,68,1,12.6,LOW,0
+Algorithms & Data Structures,Data Structures,62.4,2,14,53,3,46.2,MEDIUM,1
+Operating Systems,Deadlock Prevention,57.5,0,0,15,4,2.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,50.7,0,6,55,5,82.6,HIGH,1
+Cybersecurity,Public Key Cryptography,78.4,2,20,24,1,52.1,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,90.3,1,45,39,1,87.9,HIGH,1
+Computer Architecture,Cache Memory,40.5,4,13,117,6,38.6,LOW,1
+Algorithms & Data Structures,Recursion,92.7,1,19,79,0,56.3,MEDIUM,0
+Algorithms & Data Structures,Recursion,70.9,1,32,87,3,86.3,HIGH,1
+Cybersecurity,Public Key Cryptography,82.5,4,15,98,2,21.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,68.4,0,6,15,4,79.9,HIGH,1
+Computer Architecture,Cache Memory,93.3,3,7,15,0,16.1,LOW,0
+Software Engineering,Object-Oriented Design,79.8,5,12,97,1,14.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,77.6,0,5,60,2,56.3,MEDIUM,0
+Computer Networks,TCP/IP Protocol,81.4,3,15,50,1,29.8,LOW,0
+Cybersecurity,Public Key Cryptography,59.9,1,6,58,3,37.9,LOW,0
+Computer Architecture,Cache Memory,75.3,1,8,38,2,37.8,LOW,0
+Database Management Systems,DBMS Normalization,54.2,0,9,63,5,94.1,HIGH,1
+Software Engineering,Object-Oriented Design,60.5,1,11,114,4,52.7,MEDIUM,0
+Operating Systems,Deadlock Prevention,74.8,1,0,26,1,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,93.6,3,5,56,0,9.7,LOW,0
+Software Engineering,Object-Oriented Design,78.1,2,31,62,1,62.2,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,79.4,2,5,85,2,14.0,LOW,0
+Operating Systems,Deadlock Prevention,68.2,3,2,15,3,6.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,44.0,5,1,47,5,3.1,LOW,0
+Computer Architecture,Cache Memory,59.4,0,7,77,4,79.5,HIGH,1
+Computer Networks,TCP/IP Protocol,60.7,4,2,23,5,7.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,52.9,3,2,41,5,7.7,LOW,0
+Database Management Systems,SQL JOIN,66.8,1,2,51,2,12.4,LOW,0
+Database Management Systems,SQL JOIN,56.4,3,41,71,4,73.9,HIGH,1
+Computer Networks,TCP/IP Protocol,86.1,1,16,93,0,50.3,MEDIUM,0
+Algorithms & Data Structures,Data Structures,68.5,3,14,60,2,31.4,LOW,1
+Database Management Systems,DBMS Normalization,54.2,2,2,44,6,10.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,51.5,2,0,15,5,0.0,LOW,0
+Operating Systems,Deadlock Prevention,58.7,2,25,20,4,76.4,HIGH,1
+Algorithms & Data Structures,Recursion,56.2,0,18,58,2,97.6,HIGH,1
+Programming & Scripting,Python Functions,83.2,1,1,77,2,4.5,LOW,0
+Algorithms & Data Structures,Recursion,89.2,4,2,15,0,6.8,LOW,0
+Computer Architecture,Cache Memory,69.3,4,4,29,3,10.2,LOW,0
+Algorithms & Data Structures,Data Structures,58.7,1,8,77,3,45.0,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,100.0,3,2,29,0,5.2,LOW,0
+Computer Architecture,Cache Memory,62.6,3,9,105,3,21.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,54.4,2,3,17,6,20.8,LOW,0
+Operating Systems,Deadlock Prevention,61.1,4,27,16,4,59.7,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,58.3,1,6,21,5,49.8,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,51.3,1,10,48,3,59.2,MEDIUM,0
+Database Management Systems,DBMS Normalization,58.7,0,32,87,5,99.2,HIGH,1
+Algorithms & Data Structures,Recursion,75.9,0,21,69,4,99.3,HIGH,1
+Operating Systems,Deadlock Prevention,76.4,3,0,49,5,2.5,LOW,0
+Artificial Intelligence & ML,Machine Learning,49.3,2,0,24,4,1.0,LOW,0
+Computer Architecture,Cache Memory,71.5,3,13,98,4,27.9,LOW,0
+Database Management Systems,SQL JOIN,86.5,3,3,51,0,4.7,LOW,0
+Database Management Systems,DBMS Normalization,29.5,0,1,57,6,40.6,MEDIUM,0
+Algorithms & Data Structures,Data Structures,81.8,4,16,66,1,22.5,LOW,0
+Artificial Intelligence & ML,Machine Learning,59.9,5,19,52,2,31.9,LOW,1
+Computer Networks,TCP/IP Protocol,57.5,2,14,52,3,49.2,MEDIUM,1
+Computer Architecture,Cache Memory,70.2,3,7,32,1,16.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,100.0,0,39,75,0,97.8,HIGH,1
+Database Management Systems,SQL JOIN,62.3,0,4,46,3,59.6,MEDIUM,0
+Algorithms & Data Structures,Data Structures,74.1,0,6,85,3,61.2,MEDIUM,0
+Database Management Systems,SQL JOIN,58.6,1,9,67,2,48.9,MEDIUM,0
+Database Management Systems,DBMS Normalization,72.4,2,20,69,2,47.8,MEDIUM,0
+Algorithms & Data Structures,Recursion,50.1,1,45,84,4,97.7,HIGH,1
+Database Management Systems,SQL JOIN,69.8,1,19,18,2,78.9,HIGH,1
+Algorithms & Data Structures,Data Structures,53.1,0,0,67,5,0.9,LOW,0
+Database Management Systems,SQL JOIN,67.6,4,23,45,3,44.7,MEDIUM,1
+Computer Architecture,Cache Memory,57.1,0,8,81,5,84.3,HIGH,1
+Algorithms & Data Structures,Data Structures,75.7,1,5,54,2,23.9,LOW,0
+Software Engineering,Object-Oriented Design,70.3,1,10,23,4,52.5,MEDIUM,0
+Computer Networks,TCP/IP Protocol,75.4,0,28,80,0,98.6,HIGH,1
+Computer Networks,TCP/IP Protocol,76.3,4,8,24,2,15.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,52.7,1,2,33,6,19.5,LOW,0
+Algorithms & Data Structures,Data Structures,60.5,1,7,78,3,37.5,LOW,0
+Programming & Scripting,Python Functions,37.6,4,31,81,6,71.6,HIGH,1
+Artificial Intelligence & ML,Machine Learning,70.2,1,13,99,3,54.6,MEDIUM,0
+Programming & Scripting,Python Functions,86.4,3,7,42,1,14.0,LOW,0
+Software Engineering,Object-Oriented Design,77.6,1,16,76,2,59.9,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,77.2,0,2,56,4,31.5,LOW,0
+Computer Networks,TCP/IP Protocol,53.1,2,23,37,5,79.1,HIGH,1
+Computer Architecture,Cache Memory,42.2,3,8,52,7,36.3,LOW,1
+Algorithms & Data Structures,Recursion,62.4,0,4,60,3,57.7,MEDIUM,0
+Software Engineering,Object-Oriented Design,72.5,3,5,59,4,13.8,LOW,0
+Software Engineering,Object-Oriented Design,48.7,5,32,62,5,60.9,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,56.6,2,7,88,5,27.3,LOW,1
+Artificial Intelligence & ML,Machine Learning,81.1,1,2,71,0,7.0,LOW,0
+Operating Systems,Deadlock Prevention,78.5,3,22,61,1,36.3,LOW,0
+Computer Networks,TCP/IP Protocol,65.7,3,19,92,4,40.5,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,70.2,2,29,80,4,64.8,MEDIUM,0
+Software Engineering,Object-Oriented Design,60.8,1,14,105,2,57.5,MEDIUM,1
+Algorithms & Data Structures,Data Structures,73.6,1,0,41,3,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,76.4,1,0,60,3,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,57.1,3,14,90,3,35.8,LOW,1
+Cybersecurity,Public Key Cryptography,68.5,0,13,63,3,88.8,HIGH,1
+Computer Networks,TCP/IP Protocol,86.7,4,45,56,2,50.5,MEDIUM,0
+Software Engineering,Object-Oriented Design,62.3,4,5,71,3,9.0,LOW,0
+Operating Systems,Deadlock Prevention,62.1,1,3,84,4,19.2,LOW,0
+Database Management Systems,SQL JOIN,77.5,4,34,52,4,51.1,MEDIUM,0
+Operating Systems,Deadlock Prevention,43.1,1,3,42,6,33.5,LOW,0
+Operating Systems,Deadlock Prevention,94.6,0,8,29,0,63.9,MEDIUM,0
+Algorithms & Data Structures,Recursion,85.9,1,17,70,0,48.5,MEDIUM,0
+Cybersecurity,Public Key Cryptography,70.0,2,3,47,4,11.7,LOW,0
+Algorithms & Data Structures,Recursion,60.1,2,21,35,2,64.4,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,59.1,2,30,87,3,72.1,HIGH,1
+Database Management Systems,DBMS Normalization,58.4,1,0,88,3,0.5,LOW,0
+Operating Systems,Deadlock Prevention,82.4,1,7,62,1,28.5,LOW,0
+Database Management Systems,SQL JOIN,71.2,1,13,64,2,51.9,MEDIUM,0
+Computer Architecture,Cache Memory,76.6,1,10,93,2,39.5,LOW,0
+Operating Systems,Deadlock Prevention,69.1,0,4,87,2,49.9,MEDIUM,0
+Algorithms & Data Structures,Data Structures,65.5,3,8,75,1,18.2,LOW,0
+Algorithms & Data Structures,Data Structures,66.6,3,8,63,5,20.7,LOW,1
+Algorithms & Data Structures,Data Structures,68.0,1,3,91,4,17.4,LOW,0
+Programming & Scripting,Python Functions,70.7,0,39,91,2,100.0,HIGH,1
+Database Management Systems,DBMS Normalization,46.5,1,18,60,4,85.4,HIGH,1
+Programming & Scripting,Python Functions,55.0,2,11,97,4,45.1,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,77.7,4,3,76,2,2.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,66.5,0,8,74,2,75.2,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,56.0,4,27,101,5,52.8,MEDIUM,1
+Software Engineering,Object-Oriented Design,97.1,4,29,74,0,30.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,76.5,2,10,48,3,27.8,LOW,0
+Algorithms & Data Structures,Recursion,56.8,2,4,57,6,19.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,68.4,5,18,41,3,29.0,LOW,1
+Operating Systems,Deadlock Prevention,80.1,0,20,71,2,94.5,HIGH,1
+Computer Architecture,Cache Memory,49.0,5,45,42,6,74.9,HIGH,1
+Artificial Intelligence & ML,Machine Learning,64.2,1,4,15,3,30.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,51.4,3,45,112,4,80.3,HIGH,1
+Software Engineering,Object-Oriented Design,75.9,3,23,88,0,39.0,LOW,0
+Operating Systems,Deadlock Prevention,52.7,5,2,59,2,4.2,LOW,0
+Database Management Systems,SQL JOIN,79.0,1,5,93,1,21.5,LOW,0
+Database Management Systems,SQL JOIN,65.6,3,0,83,3,0.8,LOW,0
+Software Engineering,Object-Oriented Design,67.3,5,0,54,2,3.0,LOW,0
+Operating Systems,Deadlock Prevention,64.2,2,6,73,4,21.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,77.5,0,10,36,2,82.0,HIGH,1
+Programming & Scripting,Python Functions,49.1,1,0,67,6,0.0,LOW,0
+Software Engineering,Object-Oriented Design,73.1,2,8,76,1,23.0,LOW,0
+Computer Networks,TCP/IP Protocol,92.2,3,9,89,1,13.9,LOW,0
+Algorithms & Data Structures,Recursion,69.4,1,9,79,3,44.3,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,70.1,2,1,56,3,6.7,LOW,0
+Operating Systems,Deadlock Prevention,71.8,0,0,36,0,1.0,LOW,0
+Programming & Scripting,Python Functions,92.4,2,18,92,1,37.4,LOW,0
+Database Management Systems,SQL JOIN,63.9,5,4,52,5,7.0,LOW,0
+Cybersecurity,Public Key Cryptography,79.0,0,0,76,1,1.6,LOW,0
+Algorithms & Data Structures,Recursion,73.2,1,5,109,3,22.3,LOW,0
+Computer Architecture,Cache Memory,60.9,0,6,54,4,71.2,HIGH,1
+Programming & Scripting,Python Functions,100.0,1,2,32,0,7.5,LOW,0
+Operating Systems,Deadlock Prevention,51.6,2,1,53,6,9.9,LOW,0
+Cybersecurity,Public Key Cryptography,83.0,2,4,24,0,12.2,LOW,0
+Software Engineering,Object-Oriented Design,66.4,1,1,40,2,7.0,LOW,0
+Database Management Systems,SQL JOIN,54.6,2,9,94,5,34.7,LOW,1
+Software Engineering,Object-Oriented Design,76.5,1,13,57,1,50.3,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,42.7,1,3,106,3,24.8,LOW,0
+Computer Networks,TCP/IP Protocol,86.2,3,21,64,0,34.8,LOW,0
+Algorithms & Data Structures,Data Structures,37.2,1,13,68,4,79.8,HIGH,1
+Database Management Systems,SQL JOIN,67.2,2,3,65,3,11.6,LOW,0
+Operating Systems,Deadlock Prevention,85.3,0,6,71,2,53.9,MEDIUM,0
+Database Management Systems,SQL JOIN,78.5,2,24,23,2,61.6,MEDIUM,0
+Database Management Systems,DBMS Normalization,69.2,4,6,30,4,12.0,LOW,0
+Algorithms & Data Structures,Recursion,57.2,1,39,42,4,99.1,HIGH,1
+Database Management Systems,DBMS Normalization,88.1,3,4,68,2,9.7,LOW,0
+Operating Systems,Deadlock Prevention,56.5,3,6,86,3,15.6,LOW,0
+Computer Networks,TCP/IP Protocol,72.3,3,14,16,2,38.3,LOW,0
+Computer Architecture,Cache Memory,61.0,3,17,83,5,42.3,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,47.9,4,11,53,5,31.3,LOW,1
+Operating Systems,Deadlock Prevention,63.1,2,7,117,3,21.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,84.7,0,11,68,0,74.4,HIGH,1
+Cybersecurity,Public Key Cryptography,81.9,1,15,46,3,58.7,MEDIUM,0
+Database Management Systems,DBMS Normalization,88.6,4,14,77,0,20.3,LOW,0
+Computer Networks,TCP/IP Protocol,87.8,1,5,88,1,18.6,LOW,0
+Algorithms & Data Structures,Recursion,71.0,4,1,81,3,0.2,LOW,0
+Database Management Systems,SQL JOIN,63.5,4,22,88,4,41.0,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,73.9,1,26,95,2,76.8,HIGH,1
+Database Management Systems,DBMS Normalization,60.9,4,39,64,4,62.0,MEDIUM,1
+Cybersecurity,Public Key Cryptography,75.1,2,12,35,2,37.9,LOW,0
+Database Management Systems,SQL JOIN,74.8,0,8,33,3,78.7,HIGH,1
+Computer Networks,TCP/IP Protocol,51.1,0,14,48,3,97.8,HIGH,1
+Computer Networks,TCP/IP Protocol,86.0,0,26,79,2,97.5,HIGH,1
+Algorithms & Data Structures,Recursion,75.3,2,7,87,2,20.3,LOW,0
+Operating Systems,Deadlock Prevention,62.6,1,13,83,3,60.4,MEDIUM,0
+Operating Systems,Deadlock Prevention,91.9,2,16,138,3,33.9,LOW,0
+Operating Systems,Deadlock Prevention,68.8,1,2,108,4,12.7,LOW,0
+Computer Architecture,Cache Memory,59.5,4,10,71,4,21.3,LOW,0
+Computer Architecture,Cache Memory,64.2,2,1,73,3,3.3,LOW,0
+Operating Systems,Deadlock Prevention,89.1,2,22,68,1,44.1,MEDIUM,0
+Cybersecurity,Public Key Cryptography,76.8,0,1,15,1,18.5,LOW,0
+Programming & Scripting,Python Functions,87.2,0,16,62,1,86.9,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,79.8,0,38,55,0,97.9,HIGH,1
+Artificial Intelligence & ML,Machine Learning,77.6,2,10,137,2,23.5,LOW,0
+Operating Systems,Deadlock Prevention,57.3,1,10,89,5,54.2,MEDIUM,1
+Database Management Systems,SQL JOIN,89.4,4,8,53,2,13.3,LOW,0
+Computer Networks,TCP/IP Protocol,78.3,0,5,25,3,63.7,MEDIUM,0
+Algorithms & Data Structures,Recursion,83.6,3,12,63,1,19.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,58.0,1,0,27,5,0.0,LOW,0
+Programming & Scripting,Python Functions,86.9,2,4,57,0,11.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,34.1,4,0,55,8,3.3,LOW,0
+Cybersecurity,Public Key Cryptography,70.4,4,2,74,2,4.7,LOW,0
+Algorithms & Data Structures,Recursion,73.9,1,0,72,2,0.0,LOW,0
+Operating Systems,Deadlock Prevention,83.6,2,12,15,1,35.4,LOW,0
+Database Management Systems,SQL JOIN,55.2,2,7,15,5,35.7,LOW,1
+Computer Networks,TCP/IP Protocol,59.5,3,0,53,6,0.5,LOW,0
+Programming & Scripting,Python Functions,98.2,1,24,84,0,61.7,MEDIUM,0
+Programming & Scripting,Python Functions,82.6,3,3,37,0,7.6,LOW,0
+Cybersecurity,Public Key Cryptography,68.4,1,6,15,2,37.7,LOW,0
+Software Engineering,Object-Oriented Design,53.8,0,10,40,3,90.8,HIGH,1
+Cybersecurity,Public Key Cryptography,61.7,1,0,29,6,2.8,LOW,0
+Database Management Systems,SQL JOIN,53.2,1,6,50,4,42.9,MEDIUM,0
+Operating Systems,Deadlock Prevention,62.4,1,4,75,2,22.8,LOW,0
+Computer Networks,TCP/IP Protocol,67.7,2,7,54,1,20.3,LOW,0
+Programming & Scripting,Python Functions,59.0,1,19,71,4,76.6,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,77.5,1,13,84,3,51.3,MEDIUM,0
+Computer Architecture,Cache Memory,90.9,2,2,30,1,5.2,LOW,0
+Software Engineering,Object-Oriented Design,64.9,0,15,66,3,94.0,HIGH,1
+Programming & Scripting,Python Functions,100.0,1,7,68,1,22.1,LOW,0
+Computer Networks,TCP/IP Protocol,66.4,4,41,49,2,62.5,MEDIUM,1
+Programming & Scripting,Python Functions,79.5,0,26,42,4,99.6,HIGH,1
+Cybersecurity,Public Key Cryptography,75.2,1,45,100,3,91.5,HIGH,1
+Algorithms & Data Structures,Data Structures,54.0,4,16,61,5,40.6,MEDIUM,1
+Algorithms & Data Structures,Data Structures,78.3,0,6,31,2,66.4,MEDIUM,0
+Programming & Scripting,Python Functions,90.6,0,13,24,1,87.3,HIGH,1
+Database Management Systems,SQL JOIN,67.8,0,7,43,4,79.1,HIGH,1
+Algorithms & Data Structures,Recursion,66.1,1,16,81,4,64.3,MEDIUM,1
+Software Engineering,Object-Oriented Design,77.0,3,6,48,0,13.6,LOW,0
+Operating Systems,Deadlock Prevention,99.1,1,26,45,1,67.1,MEDIUM,0
+Database Management Systems,DBMS Normalization,52.1,3,2,123,3,8.6,LOW,0
+Computer Networks,TCP/IP Protocol,74.6,0,3,53,2,41.2,MEDIUM,0
+Cybersecurity,Public Key Cryptography,68.1,4,26,41,3,45.5,MEDIUM,1
+Algorithms & Data Structures,Data Structures,67.8,5,14,55,2,23.9,LOW,1
+Artificial Intelligence & ML,Machine Learning,74.8,1,23,29,2,76.1,HIGH,1
+Software Engineering,Object-Oriented Design,68.2,1,1,75,2,6.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,67.6,2,9,15,4,37.5,LOW,0
+Database Management Systems,SQL JOIN,76.4,2,36,41,4,73.9,HIGH,1
+Artificial Intelligence & ML,Machine Learning,63.2,4,6,37,3,15.0,LOW,0
+Database Management Systems,DBMS Normalization,60.4,3,11,56,4,29.3,LOW,0
+Database Management Systems,SQL JOIN,91.5,0,18,88,0,86.5,HIGH,1
+Database Management Systems,DBMS Normalization,79.7,1,2,34,0,10.6,LOW,0
+Algorithms & Data Structures,Data Structures,69.2,0,3,56,5,47.5,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,67.3,2,0,68,3,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,81.1,1,6,53,2,26.7,LOW,0
+Algorithms & Data Structures,Data Structures,66.7,1,9,75,4,44.3,MEDIUM,0
+Database Management Systems,DBMS Normalization,72.0,2,7,38,4,25.7,LOW,0
+Algorithms & Data Structures,Recursion,45.2,0,13,22,4,98.7,HIGH,1
+Database Management Systems,DBMS Normalization,52.5,1,12,75,4,64.4,MEDIUM,0
+Operating Systems,Deadlock Prevention,63.2,4,8,43,4,18.8,LOW,0
+Algorithms & Data Structures,Recursion,55.3,1,5,70,5,37.6,LOW,0
+Operating Systems,Deadlock Prevention,92.6,0,32,78,0,96.1,HIGH,1
+Computer Architecture,Cache Memory,60.5,0,4,49,3,58.6,MEDIUM,0
+Operating Systems,Deadlock Prevention,58.7,0,14,98,3,93.2,HIGH,1
+Algorithms & Data Structures,Recursion,68.3,5,17,26,3,27.2,LOW,1
+Algorithms & Data Structures,Data Structures,82.2,2,1,78,2,4.7,LOW,0
+Operating Systems,Deadlock Prevention,64.4,2,5,107,3,17.5,LOW,0
+Programming & Scripting,Python Functions,61.0,3,3,110,4,8.9,LOW,0
+Algorithms & Data Structures,Data Structures,53.8,2,14,99,4,49.0,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,48.7,0,1,72,4,24.5,LOW,0
+Operating Systems,Deadlock Prevention,80.6,3,6,15,2,16.2,LOW,0
+Database Management Systems,SQL JOIN,70.5,2,21,62,2,54.6,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,86.9,1,1,15,2,6.8,LOW,0
+Programming & Scripting,Python Functions,65.7,2,7,15,2,32.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,52.8,0,0,54,5,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,68.3,3,11,91,3,27.2,LOW,0
+Database Management Systems,SQL JOIN,52.0,0,4,39,6,74.2,HIGH,1
+Cybersecurity,Public Key Cryptography,75.7,3,8,57,3,19.4,LOW,0
+Programming & Scripting,Python Functions,80.8,0,2,15,1,31.5,LOW,0
+Database Management Systems,DBMS Normalization,79.8,5,23,97,1,25.6,LOW,0
+Database Management Systems,DBMS Normalization,78.8,2,7,104,1,16.5,LOW,0
+Operating Systems,Deadlock Prevention,46.0,2,2,108,6,12.3,LOW,0
+Cybersecurity,Public Key Cryptography,84.8,1,7,88,0,27.4,LOW,0
+Operating Systems,Deadlock Prevention,62.4,1,22,92,3,78.5,HIGH,1
+Database Management Systems,DBMS Normalization,63.9,0,0,91,1,0.5,LOW,0
+Cybersecurity,Public Key Cryptography,60.4,0,0,15,4,2.2,LOW,0
+Computer Networks,TCP/IP Protocol,75.3,1,3,28,1,16.5,LOW,0
+Algorithms & Data Structures,Data Structures,34.5,0,4,57,7,86.5,HIGH,1
+Software Engineering,Object-Oriented Design,82.7,1,2,28,2,13.8,LOW,0
+Operating Systems,Deadlock Prevention,55.0,1,27,37,6,95.0,HIGH,1
+Computer Networks,TCP/IP Protocol,75.2,0,22,70,3,96.3,HIGH,1
+Operating Systems,Deadlock Prevention,79.8,5,3,42,2,0.6,LOW,0
+Programming & Scripting,Python Functions,71.7,0,24,15,2,99.9,HIGH,1
+Algorithms & Data Structures,Recursion,57.6,1,8,72,4,45.6,MEDIUM,0
+Database Management Systems,DBMS Normalization,79.3,0,8,81,1,66.7,MEDIUM,0
+Database Management Systems,DBMS Normalization,68.3,4,24,61,2,38.0,LOW,1
+Operating Systems,Deadlock Prevention,52.7,1,6,65,3,38.5,LOW,0
+Computer Architecture,Cache Memory,84.1,3,1,90,1,1.8,LOW,0
+Algorithms & Data Structures,Recursion,71.3,2,13,29,1,39.0,LOW,0
+Computer Networks,TCP/IP Protocol,49.9,1,2,56,6,19.0,LOW,0
+Algorithms & Data Structures,Data Structures,85.5,0,7,15,2,74.0,HIGH,1
+Operating Systems,Deadlock Prevention,50.2,2,1,15,4,5.9,LOW,0
+Algorithms & Data Structures,Data Structures,83.3,2,13,57,2,34.9,LOW,0
+Algorithms & Data Structures,Dynamic Programming,75.3,3,22,44,2,44.1,MEDIUM,0
+Algorithms & Data Structures,Recursion,42.2,2,0,15,7,0.7,LOW,0
+Computer Networks,TCP/IP Protocol,82.9,1,9,69,0,33.1,LOW,0
+Computer Networks,TCP/IP Protocol,52.6,1,23,37,5,89.9,HIGH,1
+Database Management Systems,SQL JOIN,55.7,0,2,87,3,35.1,LOW,0
+Algorithms & Data Structures,Recursion,59.8,3,19,68,2,44.6,MEDIUM,1
+Cybersecurity,Public Key Cryptography,68.9,4,16,59,4,34.6,LOW,1
+Computer Networks,TCP/IP Protocol,56.1,0,8,15,5,93.5,HIGH,1
+Operating Systems,Deadlock Prevention,40.1,2,3,27,7,25.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,58.7,4,38,49,4,63.8,MEDIUM,1
+Programming & Scripting,Python Functions,91.2,3,5,72,0,6.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,54.1,0,6,79,5,77.1,HIGH,1
+Programming & Scripting,Python Functions,77.6,4,5,78,1,5.4,LOW,0
+Database Management Systems,DBMS Normalization,70.5,1,6,15,3,38.0,LOW,0
+Cybersecurity,Public Key Cryptography,84.7,5,8,79,1,8.1,LOW,0
+Database Management Systems,DBMS Normalization,48.6,0,25,64,3,97.7,HIGH,1
+Software Engineering,Object-Oriented Design,81.2,0,0,31,2,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,50.7,2,9,48,4,42.0,MEDIUM,0
+Algorithms & Data Structures,Recursion,76.6,1,1,15,1,5.8,LOW,0
+Cybersecurity,Public Key Cryptography,54.3,1,11,15,5,74.2,HIGH,1
+Cybersecurity,Public Key Cryptography,90.9,2,0,60,1,0.9,LOW,0
+Cybersecurity,Public Key Cryptography,79.3,3,22,74,2,38.5,LOW,0
+Database Management Systems,DBMS Normalization,81.3,1,5,37,2,25.8,LOW,0
+Computer Networks,TCP/IP Protocol,57.8,2,6,78,4,24.0,LOW,0
+Operating Systems,Deadlock Prevention,40.3,5,5,35,7,21.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,49.6,2,0,38,6,0.9,LOW,0
+Algorithms & Data Structures,Data Structures,53.5,1,2,72,4,14.1,LOW,0
+Computer Networks,TCP/IP Protocol,92.7,0,19,44,0,89.8,HIGH,1
+Software Engineering,Object-Oriented Design,82.3,0,6,76,1,54.9,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,54.7,2,14,59,4,51.7,MEDIUM,1
+Operating Systems,Deadlock Prevention,60.3,3,4,93,3,9.5,LOW,0
+Operating Systems,Deadlock Prevention,67.8,1,40,58,5,94.8,HIGH,1
+Database Management Systems,DBMS Normalization,25.0,0,17,62,5,99.8,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,58.2,3,0,92,4,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,56.3,2,14,87,2,47.2,MEDIUM,1
+Programming & Scripting,Python Functions,85.8,1,41,23,0,89.6,HIGH,1
+Software Engineering,Object-Oriented Design,83.8,3,10,15,1,22.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,77.4,0,8,60,3,73.8,HIGH,1
+Algorithms & Data Structures,Recursion,47.0,2,0,32,5,0.0,LOW,0
+Computer Networks,TCP/IP Protocol,65.6,2,8,64,3,27.9,LOW,0
+Algorithms & Data Structures,Data Structures,71.2,2,8,40,3,28.3,LOW,0
+Artificial Intelligence & ML,Machine Learning,75.6,3,2,82,4,4.2,LOW,0
+Database Management Systems,SQL JOIN,68.7,1,2,41,1,15.1,LOW,0
+Algorithms & Data Structures,Recursion,65.7,1,0,83,3,0.0,LOW,0
+Database Management Systems,DBMS Normalization,63.4,3,45,46,3,76.6,HIGH,1
+Computer Networks,TCP/IP Protocol,63.7,4,8,60,2,16.0,LOW,0
+Software Engineering,Object-Oriented Design,74.5,2,24,57,1,55.7,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,74.1,0,1,69,4,12.2,LOW,0
+Cybersecurity,Public Key Cryptography,95.6,2,0,15,1,0.6,LOW,0
+Artificial Intelligence & ML,Machine Learning,82.8,1,1,68,3,4.3,LOW,0
+Artificial Intelligence & ML,Machine Learning,82.0,2,1,104,1,4.0,LOW,0
+Database Management Systems,SQL JOIN,67.8,3,3,40,3,8.1,LOW,0
+Cybersecurity,Public Key Cryptography,46.7,1,2,72,6,20.6,LOW,0
+Database Management Systems,DBMS Normalization,67.8,0,5,48,2,62.2,MEDIUM,0
+Software Engineering,Object-Oriented Design,71.4,2,12,59,4,38.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,87.3,2,11,15,0,30.5,LOW,0
+Algorithms & Data Structures,Recursion,39.4,2,12,77,7,61.0,MEDIUM,1
+Computer Networks,TCP/IP Protocol,69.1,2,5,102,4,17.8,LOW,0
+Database Management Systems,SQL JOIN,33.4,2,13,85,9,75.5,HIGH,1
+Cybersecurity,Public Key Cryptography,82.0,0,0,15,2,0.0,LOW,0
+Database Management Systems,SQL JOIN,89.9,1,2,129,1,6.8,LOW,0
+Operating Systems,Deadlock Prevention,59.8,0,3,53,2,48.6,MEDIUM,0
+Programming & Scripting,Python Functions,78.6,0,24,31,3,98.9,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,49.5,2,0,37,2,0.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,74.6,0,1,79,2,12.1,LOW,0
+Programming & Scripting,Python Functions,100.0,1,45,15,0,89.8,HIGH,1
+Software Engineering,Object-Oriented Design,73.9,2,36,54,2,73.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,70.1,3,16,63,2,35.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,68.8,0,1,15,3,22.2,LOW,0
+Algorithms & Data Structures,Data Structures,73.7,3,15,39,2,33.5,LOW,0
+Algorithms & Data Structures,Recursion,56.6,1,4,29,3,32.3,LOW,0
+Algorithms & Data Structures,Data Structures,82.8,3,0,69,1,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,94.4,2,24,56,0,44.8,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,82.1,2,2,63,1,5.4,LOW,0
+Database Management Systems,SQL JOIN,68.5,1,14,15,2,68.6,MEDIUM,1
+Algorithms & Data Structures,Recursion,77.8,1,12,116,0,41.9,MEDIUM,0
+Algorithms & Data Structures,Recursion,68.6,2,14,75,5,44.6,MEDIUM,1
+Database Management Systems,DBMS Normalization,74.0,3,7,17,2,21.5,LOW,0
+Operating Systems,Deadlock Prevention,52.1,5,8,48,4,21.3,LOW,0
+Computer Networks,TCP/IP Protocol,64.5,2,20,75,2,55.5,MEDIUM,1
+Computer Architecture,Cache Memory,59.4,1,9,30,3,53.0,MEDIUM,0
+Programming & Scripting,Python Functions,81.6,0,3,68,0,31.8,LOW,0
+Algorithms & Data Structures,Data Structures,87.5,2,10,106,0,20.8,LOW,0
+Operating Systems,Deadlock Prevention,82.7,2,0,87,2,2.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,28.8,0,14,69,7,100.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,66.5,0,4,41,4,58.4,MEDIUM,0
+Operating Systems,Deadlock Prevention,76.2,2,5,93,3,14.2,LOW,0
+Software Engineering,Object-Oriented Design,72.8,4,5,79,2,11.6,LOW,0
+Programming & Scripting,Python Functions,67.4,0,19,80,3,95.3,HIGH,1
+Cybersecurity,Public Key Cryptography,65.9,0,22,31,2,99.1,HIGH,1
+Database Management Systems,SQL JOIN,54.9,1,9,53,4,56.6,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,51.2,3,4,30,4,15.9,LOW,0
+Computer Networks,TCP/IP Protocol,60.8,3,6,35,3,18.4,LOW,0
+Algorithms & Data Structures,Recursion,64.0,1,1,57,2,4.9,LOW,0
+Algorithms & Data Structures,Data Structures,59.7,0,19,80,4,98.6,HIGH,1
+Algorithms & Data Structures,Recursion,72.8,2,1,56,3,4.8,LOW,0
+Database Management Systems,DBMS Normalization,62.4,1,8,94,5,47.6,MEDIUM,1
+Algorithms & Data Structures,Data Structures,94.9,2,0,42,0,0.1,LOW,0
+Algorithms & Data Structures,Recursion,64.0,3,8,15,3,27.5,LOW,0
+Computer Architecture,Cache Memory,81.5,1,3,59,3,13.7,LOW,0
+Algorithms & Data Structures,Recursion,75.7,0,19,15,4,96.8,HIGH,1
+Software Engineering,Object-Oriented Design,83.4,1,45,20,0,92.1,HIGH,1
+Artificial Intelligence & ML,Machine Learning,64.0,4,4,70,4,8.9,LOW,0
+Software Engineering,Object-Oriented Design,64.7,0,12,101,5,90.3,HIGH,1
+Software Engineering,Object-Oriented Design,80.9,0,45,77,2,100.0,HIGH,1
+Algorithms & Data Structures,Data Structures,50.1,2,3,15,4,21.2,LOW,0
+Algorithms & Data Structures,Data Structures,76.6,0,23,72,2,100.0,HIGH,1
+Programming & Scripting,Python Functions,100.0,0,0,71,0,0.8,LOW,0
+Algorithms & Data Structures,Data Structures,74.7,3,2,98,2,4.2,LOW,0
+Software Engineering,Object-Oriented Design,82.8,0,0,66,2,2.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,58.3,2,35,15,3,90.0,HIGH,1
+Computer Networks,TCP/IP Protocol,75.4,0,8,103,1,67.3,MEDIUM,0
+Programming & Scripting,Python Functions,54.2,0,6,75,5,75.9,HIGH,1
+Algorithms & Data Structures,Data Structures,59.4,2,0,65,4,0.0,LOW,0
+Programming & Scripting,Python Functions,70.7,3,0,71,3,0.0,LOW,0
+Algorithms & Data Structures,Recursion,55.6,1,31,62,6,92.5,HIGH,1
+Artificial Intelligence & ML,Machine Learning,54.7,2,3,30,4,14.3,LOW,0
+Database Management Systems,DBMS Normalization,67.6,2,1,55,3,3.3,LOW,0
+Operating Systems,Deadlock Prevention,55.8,0,23,70,3,97.4,HIGH,1
+Algorithms & Data Structures,Data Structures,72.6,1,7,43,1,33.8,LOW,0
+Programming & Scripting,Python Functions,64.9,3,4,87,3,11.2,LOW,0
+Algorithms & Data Structures,Recursion,59.8,0,1,77,5,18.1,LOW,0
+Programming & Scripting,Python Functions,100.0,1,14,61,0,41.0,MEDIUM,0
+Algorithms & Data Structures,Data Structures,52.0,0,7,71,4,83.7,HIGH,1
+Artificial Intelligence & ML,Machine Learning,78.2,1,7,62,2,30.4,LOW,0
+Artificial Intelligence & ML,Machine Learning,59.9,4,1,63,5,1.9,LOW,0
+Software Engineering,Object-Oriented Design,84.1,1,2,24,1,8.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,55.1,1,7,82,6,45.2,MEDIUM,1
+Computer Architecture,Cache Memory,65.5,3,6,76,5,15.7,LOW,0
+Computer Networks,TCP/IP Protocol,73.4,0,5,47,2,55.3,MEDIUM,0
+Database Management Systems,SQL JOIN,70.8,1,7,45,2,37.9,LOW,0
+Database Management Systems,SQL JOIN,90.4,3,1,96,2,1.9,LOW,0
+Algorithms & Data Structures,Data Structures,50.0,2,14,73,5,55.4,MEDIUM,1
+Database Management Systems,DBMS Normalization,84.2,1,1,59,0,2.8,LOW,0
+Database Management Systems,SQL JOIN,66.0,0,36,41,1,98.4,HIGH,1
+Software Engineering,Object-Oriented Design,68.2,1,5,73,3,29.4,LOW,0
+Operating Systems,Deadlock Prevention,78.5,2,1,34,2,4.9,LOW,0
+Operating Systems,Deadlock Prevention,84.4,3,8,78,2,14.1,LOW,0
+Algorithms & Data Structures,Recursion,33.4,1,42,37,7,100.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,47.0,1,29,43,6,93.7,HIGH,1
+Programming & Scripting,Python Functions,90.4,0,5,67,1,45.6,MEDIUM,0
+Database Management Systems,SQL JOIN,56.1,0,33,86,4,99.4,HIGH,1
+Database Management Systems,SQL JOIN,64.6,2,1,75,2,3.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,64.0,2,2,101,2,6.4,LOW,0
+Computer Architecture,Cache Memory,74.1,1,27,66,2,76.1,HIGH,1
+Database Management Systems,DBMS Normalization,81.0,0,2,36,2,29.3,LOW,0
+Programming & Scripting,Python Functions,100.0,2,6,64,0,12.5,LOW,0
+Cybersecurity,Public Key Cryptography,69.1,1,8,38,3,45.0,MEDIUM,0
+Computer Architecture,Cache Memory,37.1,1,0,31,6,0.0,LOW,0
+Programming & Scripting,Python Functions,91.6,1,9,50,1,32.4,LOW,0
+Software Engineering,Object-Oriented Design,57.8,0,8,47,5,87.7,HIGH,1
+Artificial Intelligence & ML,Machine Learning,68.4,0,2,91,2,31.3,LOW,0
+Computer Architecture,Cache Memory,65.1,0,3,15,4,54.0,MEDIUM,0
+Computer Architecture,Cache Memory,80.8,0,40,85,1,100.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,66.8,1,22,29,4,82.1,HIGH,1
+Programming & Scripting,Python Functions,98.4,0,4,85,0,35.9,LOW,0
+Computer Architecture,Cache Memory,85.2,2,32,27,1,67.0,MEDIUM,0
+Database Management Systems,SQL JOIN,92.8,1,3,58,1,10.3,LOW,0
+Computer Networks,TCP/IP Protocol,88.7,1,20,83,1,55.1,MEDIUM,0
+Algorithms & Data Structures,Recursion,51.3,1,18,45,7,83.6,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,60.8,0,28,47,4,99.0,HIGH,1
+Computer Networks,TCP/IP Protocol,92.4,0,2,66,0,21.1,LOW,0
+Computer Networks,TCP/IP Protocol,78.4,0,8,101,2,68.7,MEDIUM,0
+Cybersecurity,Public Key Cryptography,55.2,4,18,110,4,37.0,LOW,1
+Computer Networks,TCP/IP Protocol,90.7,2,11,68,0,24.7,LOW,0
+Database Management Systems,DBMS Normalization,64.6,0,4,61,4,57.5,MEDIUM,0
+Computer Networks,TCP/IP Protocol,44.2,1,12,42,6,79.8,HIGH,1
+Programming & Scripting,Python Functions,52.9,1,0,98,5,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,80.4,3,23,34,1,43.3,MEDIUM,0
+Algorithms & Data Structures,Recursion,86.8,3,35,65,1,51.9,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,64.4,2,32,54,4,77.8,HIGH,1
+Computer Networks,TCP/IP Protocol,54.5,0,4,93,4,61.5,MEDIUM,0
+Computer Networks,TCP/IP Protocol,61.5,2,1,40,3,3.8,LOW,0
+Algorithms & Data Structures,Recursion,71.1,3,9,104,2,21.3,LOW,0
+Database Management Systems,DBMS Normalization,69.9,0,2,23,3,36.6,LOW,0
+Computer Architecture,Cache Memory,49.3,3,16,70,4,44.2,MEDIUM,1
+Cybersecurity,Public Key Cryptography,79.6,1,22,63,1,70.5,HIGH,1
+Database Management Systems,SQL JOIN,82.0,1,9,53,1,36.0,LOW,0
+Computer Networks,TCP/IP Protocol,60.7,1,45,61,3,96.0,HIGH,1
+Computer Networks,TCP/IP Protocol,82.5,3,33,70,0,49.5,MEDIUM,0
+Operating Systems,Deadlock Prevention,53.2,2,6,35,6,32.5,LOW,0
+Computer Architecture,Cache Memory,59.0,1,16,45,5,77.4,HIGH,1
+Database Management Systems,DBMS Normalization,74.0,0,5,71,3,59.4,MEDIUM,0
+Database Management Systems,SQL JOIN,64.7,0,44,71,2,99.6,HIGH,1
+Programming & Scripting,Python Functions,57.8,2,1,16,6,7.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,43.8,1,0,77,5,2.0,LOW,0
+Algorithms & Data Structures,Recursion,81.8,0,23,56,0,95.2,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,52.2,4,16,75,4,38.4,LOW,1
+Artificial Intelligence & ML,Machine Learning,84.7,3,26,79,1,40.4,MEDIUM,0
+Software Engineering,Object-Oriented Design,76.1,1,9,50,2,40.5,MEDIUM,0
+Computer Architecture,Cache Memory,58.9,4,26,73,5,52.7,MEDIUM,1
+Computer Networks,TCP/IP Protocol,78.1,2,33,60,3,66.9,MEDIUM,0
+Operating Systems,Deadlock Prevention,71.9,0,4,60,2,53.1,MEDIUM,0
+Operating Systems,Deadlock Prevention,65.9,2,26,58,3,67.0,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,70.9,1,7,15,3,45.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,87.1,0,11,67,0,77.7,HIGH,1
+Artificial Intelligence & ML,Machine Learning,73.0,4,20,75,2,30.6,LOW,0
+Programming & Scripting,Python Functions,66.3,1,0,41,3,0.5,LOW,0
+Computer Networks,TCP/IP Protocol,89.2,3,6,34,1,12.0,LOW,0
+Database Management Systems,DBMS Normalization,57.0,1,2,80,5,14.7,LOW,0
+Database Management Systems,DBMS Normalization,84.5,2,3,15,1,10.6,LOW,0
+Computer Networks,TCP/IP Protocol,71.1,1,9,18,4,54.3,MEDIUM,0
+Algorithms & Data Structures,Recursion,41.8,0,11,72,6,96.1,HIGH,1
+Artificial Intelligence & ML,Machine Learning,82.4,0,23,98,2,95.3,HIGH,1
+Operating Systems,Deadlock Prevention,90.2,5,3,85,0,6.6,LOW,0
+Database Management Systems,DBMS Normalization,97.5,3,13,52,0,19.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,60.2,4,26,54,4,50.7,MEDIUM,1
+Algorithms & Data Structures,Data Structures,66.0,1,0,72,3,2.0,LOW,0
+Cybersecurity,Public Key Cryptography,56.3,0,7,15,5,90.5,HIGH,1
+Programming & Scripting,Python Functions,87.3,0,6,54,1,52.7,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,63.2,1,7,59,4,40.4,MEDIUM,0
+Database Management Systems,SQL JOIN,68.2,1,7,114,4,31.4,LOW,0
+Algorithms & Data Structures,Recursion,83.8,1,22,23,1,71.9,HIGH,1
+Computer Networks,TCP/IP Protocol,98.3,0,7,66,0,55.2,MEDIUM,0
+Database Management Systems,SQL JOIN,55.5,1,4,62,4,28.1,LOW,0
+Software Engineering,Object-Oriented Design,92.1,1,8,83,1,29.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,73.1,3,11,64,3,22.1,LOW,0
+Database Management Systems,SQL JOIN,58.9,1,24,32,4,89.8,HIGH,1
+Database Management Systems,SQL JOIN,84.6,0,3,78,0,31.8,LOW,0
+Software Engineering,Object-Oriented Design,66.2,5,1,117,2,0.0,LOW,0
+Computer Networks,TCP/IP Protocol,76.9,0,7,15,1,73.4,HIGH,1
+Computer Networks,TCP/IP Protocol,78.0,5,0,45,1,1.3,LOW,0
+Algorithms & Data Structures,Data Structures,54.6,4,2,80,4,4.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,85.8,4,1,63,1,0.8,LOW,0
+Cybersecurity,Public Key Cryptography,86.1,2,8,74,1,18.9,LOW,0
+Algorithms & Data Structures,Recursion,58.7,1,6,89,5,37.3,LOW,0
+Database Management Systems,DBMS Normalization,56.6,4,13,74,4,29.1,LOW,0
+Software Engineering,Object-Oriented Design,89.7,1,45,26,0,90.8,HIGH,1
+Artificial Intelligence & ML,Machine Learning,79.4,3,3,35,1,6.8,LOW,0
+Computer Networks,TCP/IP Protocol,69.9,4,4,67,3,10.9,LOW,0
+Database Management Systems,SQL JOIN,61.8,3,6,62,3,18.4,LOW,0
+Algorithms & Data Structures,Recursion,70.5,1,11,15,1,54.1,MEDIUM,0
+Programming & Scripting,Python Functions,83.6,1,6,44,2,27.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,84.9,5,24,55,4,29.6,LOW,0
+Algorithms & Data Structures,Recursion,55.9,3,6,68,3,18.3,LOW,0
+Database Management Systems,DBMS Normalization,75.1,0,18,101,1,90.8,HIGH,1
+Computer Architecture,Cache Memory,61.8,2,11,91,4,37.2,LOW,0
+Computer Networks,TCP/IP Protocol,69.0,2,12,53,3,39.6,LOW,0
+Artificial Intelligence & ML,Machine Learning,64.3,5,24,52,5,41.5,MEDIUM,1
+Operating Systems,Deadlock Prevention,55.9,1,11,15,3,70.6,HIGH,1
+Algorithms & Data Structures,Recursion,72.5,2,2,16,3,10.0,LOW,0
+Algorithms & Data Structures,Recursion,68.4,3,14,55,3,32.1,LOW,1
+Software Engineering,Object-Oriented Design,52.2,1,16,67,4,74.7,HIGH,1
+Database Management Systems,DBMS Normalization,75.6,1,4,73,3,21.7,LOW,0
+Software Engineering,Object-Oriented Design,34.4,1,14,61,7,90.2,HIGH,1
+Database Management Systems,SQL JOIN,66.1,1,11,40,4,56.3,MEDIUM,0
+Computer Architecture,Cache Memory,65.6,1,5,97,3,26.4,LOW,0
+Algorithms & Data Structures,Data Structures,75.6,4,2,60,1,0.7,LOW,0
+Algorithms & Data Structures,Recursion,90.6,3,13,30,0,21.7,LOW,0
+Computer Architecture,Cache Memory,65.4,1,5,57,4,28.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,64.1,1,3,76,4,17.5,LOW,0
+Computer Architecture,Cache Memory,99.9,1,0,81,0,1.7,LOW,0
+Cybersecurity,Public Key Cryptography,79.0,4,12,86,2,18.4,LOW,0
+Computer Networks,TCP/IP Protocol,47.4,1,12,77,7,73.2,HIGH,1
+Cybersecurity,Public Key Cryptography,64.1,4,10,73,3,20.3,LOW,0
+Programming & Scripting,Python Functions,68.1,4,0,63,4,1.2,LOW,0
+Database Management Systems,SQL JOIN,74.0,1,4,43,2,20.5,LOW,0
+Algorithms & Data Structures,Data Structures,75.3,0,2,71,1,24.4,LOW,0
+Algorithms & Data Structures,Data Structures,64.4,0,6,80,5,68.8,MEDIUM,0
+Software Engineering,Object-Oriented Design,67.1,1,14,65,3,59.8,MEDIUM,1
+Database Management Systems,SQL JOIN,70.2,0,14,53,2,93.7,HIGH,1
+Artificial Intelligence & ML,Machine Learning,91.3,3,4,94,1,6.4,LOW,0
+Software Engineering,Object-Oriented Design,76.8,1,45,55,5,92.5,HIGH,1
+Algorithms & Data Structures,Data Structures,62.9,4,19,53,4,38.1,LOW,1
+Programming & Scripting,Python Functions,100.0,1,0,92,0,0.0,LOW,0
+Database Management Systems,DBMS Normalization,66.4,0,2,35,4,36.7,LOW,0
+Database Management Systems,SQL JOIN,78.6,0,4,57,2,47.3,MEDIUM,0
+Programming & Scripting,Python Functions,72.5,1,8,34,2,40.4,MEDIUM,0
+Database Management Systems,DBMS Normalization,62.1,1,4,61,3,25.3,LOW,0
+Cybersecurity,Public Key Cryptography,100.0,3,2,93,0,1.0,LOW,0
+Cybersecurity,Public Key Cryptography,74.5,2,17,65,2,42.3,MEDIUM,0
+Algorithms & Data Structures,Recursion,73.3,0,0,58,3,1.7,LOW,0
+Algorithms & Data Structures,Data Structures,54.0,2,3,70,5,15.8,LOW,0
+Computer Architecture,Cache Memory,95.4,0,0,22,1,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,40.3,2,0,52,7,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,72.7,0,4,86,3,48.6,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,58.8,1,22,36,4,84.8,HIGH,1
+Algorithms & Data Structures,Data Structures,92.6,1,2,55,0,7.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,59.6,3,4,43,3,13.4,LOW,0
+Database Management Systems,SQL JOIN,49.5,4,17,72,4,40.5,MEDIUM,1
+Database Management Systems,SQL JOIN,58.0,2,26,80,3,71.2,HIGH,1
+Cybersecurity,Public Key Cryptography,71.3,5,9,108,3,12.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,41.2,0,17,96,4,99.4,HIGH,1
+Algorithms & Data Structures,Data Structures,90.1,0,16,18,1,91.5,HIGH,1
+Artificial Intelligence & ML,Machine Learning,64.2,1,11,59,5,58.2,MEDIUM,1
+Algorithms & Data Structures,Recursion,64.4,0,2,15,2,40.4,MEDIUM,0
+Cybersecurity,Public Key Cryptography,84.5,1,7,110,0,28.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,64.2,2,19,75,3,52.0,MEDIUM,1
+Database Management Systems,SQL JOIN,83.4,2,15,60,2,36.1,LOW,0
+Algorithms & Data Structures,Data Structures,82.8,0,13,93,2,85.2,HIGH,1
+Algorithms & Data Structures,Data Structures,66.4,1,17,45,5,75.2,HIGH,1
+Computer Architecture,Cache Memory,51.0,1,35,38,4,97.7,HIGH,1
+Algorithms & Data Structures,Data Structures,65.5,1,0,21,3,2.9,LOW,0
+Database Management Systems,DBMS Normalization,53.3,0,41,45,4,100.0,HIGH,1
+Computer Networks,TCP/IP Protocol,84.6,2,7,65,1,19.9,LOW,0
+Computer Architecture,Cache Memory,100.0,0,1,94,1,11.9,LOW,0
+Database Management Systems,SQL JOIN,87.4,0,7,59,0,58.8,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,71.6,2,35,51,2,72.3,HIGH,1
+Algorithms & Data Structures,Recursion,81.3,0,2,52,2,27.3,LOW,0
+Database Management Systems,SQL JOIN,74.6,2,3,42,2,11.3,LOW,0
+Programming & Scripting,Python Functions,73.2,5,1,92,4,0.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,72.8,2,0,130,3,0.0,LOW,0
+Computer Architecture,Cache Memory,62.2,2,1,89,3,2.9,LOW,0
+Operating Systems,Deadlock Prevention,74.9,3,8,116,1,14.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,76.8,1,0,51,1,0.9,LOW,0
+Database Management Systems,SQL JOIN,81.0,0,1,123,1,15.2,LOW,0
+Database Management Systems,SQL JOIN,50.4,0,16,85,5,97.9,HIGH,1
+Computer Architecture,Cache Memory,60.1,1,0,78,4,0.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,63.5,3,7,42,3,20.4,LOW,0
+Software Engineering,Object-Oriented Design,91.5,0,31,28,1,98.0,HIGH,1
+Computer Networks,TCP/IP Protocol,68.2,3,12,27,4,32.9,LOW,0
+Database Management Systems,SQL JOIN,82.6,0,1,51,3,16.1,LOW,0
+Computer Architecture,Cache Memory,63.8,1,2,31,4,13.8,LOW,0
+Database Management Systems,DBMS Normalization,77.5,3,5,106,1,8.7,LOW,0
+Database Management Systems,DBMS Normalization,69.7,1,19,30,3,74.2,HIGH,1
+Database Management Systems,DBMS Normalization,82.1,3,16,69,2,29.6,LOW,0
+Software Engineering,Object-Oriented Design,60.3,2,4,62,5,18.4,LOW,0
+Programming & Scripting,Python Functions,83.9,1,7,50,1,31.2,LOW,0
+Computer Architecture,Cache Memory,69.7,0,14,49,2,92.3,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,72.9,4,11,78,3,19.3,LOW,0
+Software Engineering,Object-Oriented Design,67.6,4,7,50,3,12.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,53.2,0,1,50,6,26.1,LOW,0
+Computer Architecture,Cache Memory,82.0,4,2,15,2,5.6,LOW,0
+Algorithms & Data Structures,Recursion,76.7,0,12,32,1,86.2,HIGH,1
+Algorithms & Data Structures,Recursion,69.9,1,0,53,3,0.0,LOW,0
+Database Management Systems,DBMS Normalization,88.5,0,0,69,1,0.0,LOW,0
+Operating Systems,Deadlock Prevention,88.1,1,28,82,0,71.9,HIGH,1
+Operating Systems,Deadlock Prevention,83.3,2,7,84,1,15.5,LOW,0
+Operating Systems,Deadlock Prevention,80.4,2,45,75,2,74.4,HIGH,1
+Artificial Intelligence & ML,Machine Learning,71.6,1,6,57,2,30.5,LOW,0
+Database Management Systems,SQL JOIN,88.6,0,0,98,3,0.0,LOW,0
+Operating Systems,Deadlock Prevention,69.6,3,6,81,2,15.1,LOW,0
+Programming & Scripting,Python Functions,73.6,4,12,62,3,22.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,81.8,3,35,52,1,54.7,MEDIUM,0
+Algorithms & Data Structures,Data Structures,77.9,2,45,51,3,78.8,HIGH,1
+Algorithms & Data Structures,Data Structures,56.3,0,0,69,5,0.8,LOW,0
+Database Management Systems,DBMS Normalization,61.3,1,11,105,4,52.5,MEDIUM,0
+Database Management Systems,SQL JOIN,88.6,1,4,93,1,16.5,LOW,0
+Operating Systems,Deadlock Prevention,81.7,1,0,15,0,2.7,LOW,0
+Algorithms & Data Structures,Recursion,67.0,2,33,62,5,78.4,HIGH,1
+Artificial Intelligence & ML,Machine Learning,58.1,1,2,44,5,19.4,LOW,0
+Computer Architecture,Cache Memory,71.3,1,12,41,1,52.7,MEDIUM,0
+Database Management Systems,DBMS Normalization,54.9,1,21,68,4,80.0,HIGH,1
+Database Management Systems,SQL JOIN,65.2,2,16,22,2,54.5,MEDIUM,1
+Cybersecurity,Public Key Cryptography,55.8,2,12,50,4,44.8,MEDIUM,0
+Algorithms & Data Structures,Data Structures,79.0,1,6,56,2,26.5,LOW,0
+Cybersecurity,Public Key Cryptography,48.1,2,34,15,5,91.1,HIGH,1
+Computer Architecture,Cache Memory,81.0,3,9,23,1,20.0,LOW,0
+Software Engineering,Object-Oriented Design,100.0,0,8,74,0,59.0,MEDIUM,0
+Cybersecurity,Public Key Cryptography,76.3,1,5,41,3,26.3,LOW,0
+Algorithms & Data Structures,Recursion,66.5,1,21,85,3,73.5,HIGH,1
+Operating Systems,Deadlock Prevention,80.3,1,15,16,2,64.5,MEDIUM,0
+Algorithms & Data Structures,Data Structures,68.2,0,1,65,2,16.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,59.5,0,3,89,4,46.1,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,52.1,0,11,76,5,93.8,HIGH,1
+Programming & Scripting,Python Functions,55.2,2,15,83,3,50.3,MEDIUM,1
+Computer Networks,TCP/IP Protocol,49.5,0,0,30,6,2.0,LOW,0
+Database Management Systems,DBMS Normalization,70.5,5,7,56,3,12.9,LOW,0
+Algorithms & Data Structures,Data Structures,77.8,4,18,58,1,30.7,LOW,0
+Algorithms & Data Structures,Data Structures,85.9,3,0,77,2,2.1,LOW,0
+Software Engineering,Object-Oriented Design,65.1,2,4,74,3,14.5,LOW,0
+Software Engineering,Object-Oriented Design,98.5,3,8,62,0,11.1,LOW,0
+Computer Networks,TCP/IP Protocol,75.6,1,0,53,3,0.0,LOW,0
+Operating Systems,Deadlock Prevention,66.9,1,0,58,4,0.0,LOW,0
+Programming & Scripting,Python Functions,70.2,5,5,104,3,6.7,LOW,0
+Computer Architecture,Cache Memory,62.5,0,25,41,4,100.0,HIGH,1
+Database Management Systems,SQL JOIN,92.1,2,14,47,0,28.3,LOW,0
+Database Management Systems,DBMS Normalization,50.0,5,5,116,3,12.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,56.6,2,3,69,5,14.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,75.1,1,21,56,1,69.0,MEDIUM,0
+Computer Networks,TCP/IP Protocol,39.5,0,6,64,4,86.5,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,85.3,1,3,102,0,12.9,LOW,0
+Software Engineering,Object-Oriented Design,91.4,1,1,63,0,3.9,LOW,0
+Database Management Systems,DBMS Normalization,63.2,5,12,67,3,22.1,LOW,0
+Database Management Systems,DBMS Normalization,62.5,4,12,41,5,29.7,LOW,1
+Algorithms & Data Structures,Dynamic Programming,58.2,3,2,58,4,6.9,LOW,0
+Algorithms & Data Structures,Data Structures,94.6,1,3,34,3,12.5,LOW,0
+Algorithms & Data Structures,Recursion,62.1,2,4,56,3,16.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,72.3,3,6,23,2,17.2,LOW,0
+Computer Networks,TCP/IP Protocol,95.1,0,11,43,0,76.3,HIGH,1
+Cybersecurity,Public Key Cryptography,66.3,1,0,33,4,0.2,LOW,0
+Database Management Systems,SQL JOIN,58.4,3,7,15,4,27.5,LOW,0
+Database Management Systems,SQL JOIN,67.3,1,40,68,2,91.7,HIGH,1
+Artificial Intelligence & ML,Machine Learning,72.8,1,9,80,2,38.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,59.4,1,2,76,5,14.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,60.0,2,8,78,4,31.8,LOW,0
+Database Management Systems,SQL JOIN,66.6,3,9,68,3,21.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,85.6,2,16,22,0,37.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,60.8,1,6,98,4,34.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,70.9,2,22,90,4,55.5,MEDIUM,0
+Computer Networks,TCP/IP Protocol,86.5,3,1,65,1,3.7,LOW,0
+Programming & Scripting,Python Functions,90.9,0,26,15,1,100.0,HIGH,1
+Algorithms & Data Structures,Recursion,61.3,3,1,46,4,3.8,LOW,0
+Database Management Systems,DBMS Normalization,66.5,2,0,15,4,0.0,LOW,0
+Database Management Systems,SQL JOIN,60.3,0,18,109,3,100.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,52.1,3,19,32,3,55.4,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,53.4,3,35,103,4,72.4,HIGH,1
+Software Engineering,Object-Oriented Design,82.2,0,1,64,2,14.0,LOW,0
+Computer Architecture,Cache Memory,65.7,4,1,58,1,2.7,LOW,0
+Database Management Systems,DBMS Normalization,73.1,2,7,96,2,17.7,LOW,0
+Cybersecurity,Public Key Cryptography,78.3,4,15,56,1,24.5,LOW,0
+Cybersecurity,Public Key Cryptography,82.4,3,1,81,1,4.0,LOW,0
+Software Engineering,Object-Oriented Design,81.7,2,4,15,1,12.2,LOW,0
+Database Management Systems,SQL JOIN,67.0,0,2,102,4,30.5,LOW,0
+Cybersecurity,Public Key Cryptography,84.7,3,5,74,2,10.3,LOW,0
+Programming & Scripting,Python Functions,81.7,5,6,74,0,6.9,LOW,0
+Software Engineering,Object-Oriented Design,83.6,0,2,123,1,19.5,LOW,0
+Database Management Systems,DBMS Normalization,78.2,0,16,43,2,91.7,HIGH,1
+Computer Architecture,Cache Memory,74.9,3,31,15,1,59.1,MEDIUM,0
+Programming & Scripting,Python Functions,64.8,1,1,59,4,7.2,LOW,0
+Database Management Systems,SQL JOIN,71.0,0,0,54,5,2.2,LOW,0
+Software Engineering,Object-Oriented Design,69.2,0,14,23,2,93.3,HIGH,1
+Computer Architecture,Cache Memory,78.4,0,0,82,2,1.9,LOW,0
+Algorithms & Data Structures,Recursion,68.5,0,4,43,0,48.5,MEDIUM,0
+Database Management Systems,DBMS Normalization,75.0,3,31,49,4,57.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,59.0,0,0,71,3,0.0,LOW,0
+Database Management Systems,DBMS Normalization,66.1,3,10,45,2,25.3,LOW,0
+Database Management Systems,SQL JOIN,97.5,0,9,62,0,61.6,MEDIUM,0
+Programming & Scripting,Python Functions,67.6,5,4,40,3,6.0,LOW,0
+Computer Architecture,Cache Memory,50.9,1,44,44,6,100.0,HIGH,1
+Algorithms & Data Structures,Data Structures,48.2,2,20,112,5,65.4,MEDIUM,1
+Cybersecurity,Public Key Cryptography,59.6,1,13,86,4,63.3,MEDIUM,0
+Programming & Scripting,Python Functions,84.0,2,40,37,2,72.4,HIGH,1
+Cybersecurity,Public Key Cryptography,62.6,2,10,42,4,37.3,LOW,0
+Database Management Systems,DBMS Normalization,65.2,2,28,35,4,73.2,HIGH,1
+Computer Architecture,Cache Memory,57.5,3,2,37,4,9.7,LOW,0
+Database Management Systems,SQL JOIN,73.2,0,10,83,2,79.9,HIGH,1
+Computer Networks,TCP/IP Protocol,75.3,1,6,37,0,29.4,LOW,0
+Programming & Scripting,Python Functions,85.4,4,17,50,0,23.9,LOW,0
+Operating Systems,Deadlock Prevention,87.1,1,11,68,1,40.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,59.4,0,0,68,5,2.1,LOW,0
+Database Management Systems,DBMS Normalization,47.8,1,0,15,4,0.0,LOW,0
+Algorithms & Data Structures,Recursion,89.3,3,8,30,0,14.9,LOW,0
+Algorithms & Data Structures,Dynamic Programming,88.0,2,5,37,0,13.4,LOW,0
+Computer Networks,TCP/IP Protocol,55.9,0,27,31,3,100.0,HIGH,1
+Operating Systems,Deadlock Prevention,73.3,0,6,118,1,58.6,MEDIUM,0
+Operating Systems,Deadlock Prevention,52.2,4,29,72,5,60.0,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,49.5,0,16,44,3,98.1,HIGH,1
+Operating Systems,Deadlock Prevention,75.2,3,20,130,2,37.6,LOW,0
+Software Engineering,Object-Oriented Design,81.8,1,1,43,1,5.1,LOW,0
+Software Engineering,Object-Oriented Design,82.2,4,21,48,0,28.1,LOW,0
+Cybersecurity,Public Key Cryptography,63.0,0,14,85,3,93.2,HIGH,1
+Algorithms & Data Structures,Data Structures,63.7,0,9,83,4,83.5,HIGH,1
+Operating Systems,Deadlock Prevention,80.1,0,4,36,3,48.4,MEDIUM,0
+Software Engineering,Object-Oriented Design,49.5,0,14,21,5,100.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,62.0,0,5,55,2,64.9,MEDIUM,0
+Algorithms & Data Structures,Data Structures,65.9,0,13,58,4,94.5,HIGH,1
+Artificial Intelligence & ML,Machine Learning,63.4,4,4,80,3,9.0,LOW,0
+Algorithms & Data Structures,Data Structures,64.0,0,1,66,3,19.5,LOW,0
+Programming & Scripting,Python Functions,70.6,3,3,77,2,6.0,LOW,0
+Computer Architecture,Cache Memory,64.6,2,13,76,3,42.2,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,46.7,1,8,118,6,53.7,MEDIUM,1
+Algorithms & Data Structures,Data Structures,71.3,1,22,89,1,69.6,MEDIUM,0
+Database Management Systems,SQL JOIN,64.2,3,0,119,5,1.1,LOW,0
+Algorithms & Data Structures,Recursion,58.0,1,12,38,5,68.3,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,41.0,1,0,15,4,0.5,LOW,0
+Programming & Scripting,Python Functions,100.0,4,6,87,0,8.3,LOW,0
+Database Management Systems,SQL JOIN,70.6,1,7,40,3,38.6,LOW,0
+Database Management Systems,SQL JOIN,97.1,0,10,41,0,71.7,HIGH,1
+Operating Systems,Deadlock Prevention,66.3,2,10,48,4,39.2,LOW,0
+Computer Networks,TCP/IP Protocol,88.8,1,16,77,0,50.0,MEDIUM,0
+Software Engineering,Object-Oriented Design,79.7,2,6,76,1,17.7,LOW,0
+Cybersecurity,Public Key Cryptography,78.9,1,41,46,2,90.7,HIGH,1
+Artificial Intelligence & ML,Machine Learning,86.7,3,17,56,0,25.3,LOW,0
+Algorithms & Data Structures,Recursion,62.1,5,13,69,6,24.2,LOW,1
+Database Management Systems,DBMS Normalization,52.9,3,21,39,5,62.1,MEDIUM,1
+Computer Networks,TCP/IP Protocol,78.4,2,2,62,4,6.3,LOW,0
+Computer Architecture,Cache Memory,79.4,1,30,90,1,74.4,HIGH,1
+Database Management Systems,SQL JOIN,69.9,0,5,39,3,66.4,MEDIUM,0
+Cybersecurity,Public Key Cryptography,74.9,1,0,94,0,0.0,LOW,0
+Database Management Systems,SQL JOIN,83.7,0,45,51,2,100.0,HIGH,1
+Programming & Scripting,Python Functions,81.4,3,9,15,2,24.8,LOW,0
+Algorithms & Data Structures,Data Structures,60.3,2,14,55,4,52.7,MEDIUM,1
+Algorithms & Data Structures,Dynamic Programming,72.4,5,8,58,3,11.3,LOW,0
+Algorithms & Data Structures,Data Structures,72.1,1,3,84,3,19.7,LOW,0
+Programming & Scripting,Python Functions,92.2,1,1,61,0,5.0,LOW,0
+Computer Networks,TCP/IP Protocol,60.1,1,5,57,2,27.1,LOW,0
+Operating Systems,Deadlock Prevention,46.8,2,45,70,5,93.7,HIGH,1
+Software Engineering,Object-Oriented Design,71.1,5,1,79,2,1.2,LOW,0
+Operating Systems,Deadlock Prevention,77.4,0,5,93,3,50.9,MEDIUM,0
+Database Management Systems,DBMS Normalization,84.1,5,6,63,1,8.0,LOW,0
+Database Management Systems,DBMS Normalization,57.5,0,18,57,5,100.0,HIGH,1
+Computer Architecture,Cache Memory,54.8,1,16,94,6,76.7,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,46.4,2,12,77,7,56.6,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,79.7,1,11,52,1,44.2,MEDIUM,0
+Operating Systems,Deadlock Prevention,68.6,2,1,87,3,3.4,LOW,0
+Software Engineering,Object-Oriented Design,78.6,4,4,59,4,6.5,LOW,0
+Computer Architecture,Cache Memory,88.1,1,4,87,0,16.2,LOW,0
+Programming & Scripting,Python Functions,65.7,4,26,15,3,53.3,MEDIUM,1
+Programming & Scripting,Python Functions,83.4,5,25,25,1,33.1,LOW,0
+Cybersecurity,Public Key Cryptography,64.7,2,2,93,3,7.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,78.4,1,20,25,2,71.2,HIGH,1
+Computer Networks,TCP/IP Protocol,70.5,2,37,65,0,70.5,HIGH,1
+Artificial Intelligence & ML,Machine Learning,61.6,1,17,71,5,71.2,HIGH,1
+Computer Networks,TCP/IP Protocol,58.3,3,5,69,5,15.7,LOW,0
+Algorithms & Data Structures,Data Structures,54.0,4,24,66,5,53.1,MEDIUM,1
+Algorithms & Data Structures,Data Structures,65.9,2,8,77,0,23.0,LOW,0
+Algorithms & Data Structures,Recursion,69.2,2,38,81,3,74.8,HIGH,1
+Computer Networks,TCP/IP Protocol,66.4,2,2,90,1,7.0,LOW,0
+Algorithms & Data Structures,Recursion,32.4,1,45,81,6,100.0,HIGH,1
+Cybersecurity,Public Key Cryptography,71.3,3,5,33,2,14.1,LOW,0
+Computer Networks,TCP/IP Protocol,56.5,2,7,84,5,33.7,LOW,1
+Software Engineering,Object-Oriented Design,60.7,0,6,74,2,67.2,MEDIUM,0
+Operating Systems,Deadlock Prevention,61.6,3,11,40,3,31.6,LOW,0
+Computer Networks,TCP/IP Protocol,72.3,5,14,53,3,21.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,57.9,1,7,47,2,41.2,MEDIUM,0
+Software Engineering,Object-Oriented Design,65.5,1,2,87,3,10.4,LOW,0
+Database Management Systems,DBMS Normalization,48.2,0,23,53,5,100.0,HIGH,1
+Algorithms & Data Structures,Recursion,57.4,1,1,24,4,9.6,LOW,0
+Database Management Systems,SQL JOIN,73.4,0,5,55,3,60.0,MEDIUM,0
+Database Management Systems,DBMS Normalization,59.7,2,29,67,5,73.7,HIGH,1
+Cybersecurity,Public Key Cryptography,92.6,1,4,62,2,18.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,59.6,1,1,17,2,6.7,LOW,0
+Algorithms & Data Structures,Data Structures,70.5,3,6,25,3,17.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,72.7,1,7,67,2,34.0,LOW,0
+Database Management Systems,SQL JOIN,57.7,1,37,39,5,93.9,HIGH,1
+Database Management Systems,DBMS Normalization,90.6,2,3,85,1,7.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,62.6,2,13,52,4,46.1,MEDIUM,0
+Operating Systems,Deadlock Prevention,79.1,0,45,15,3,97.9,HIGH,1
+Algorithms & Data Structures,Data Structures,80.9,2,18,68,2,41.1,MEDIUM,0
+Programming & Scripting,Python Functions,86.0,4,4,91,2,9.0,LOW,0
+Operating Systems,Deadlock Prevention,46.6,0,9,89,4,91.3,HIGH,1
+Algorithms & Data Structures,Data Structures,66.9,3,28,39,3,57.6,MEDIUM,1
+Operating Systems,Deadlock Prevention,95.4,1,8,71,0,26.6,LOW,0
+Database Management Systems,SQL JOIN,64.9,2,9,110,3,26.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,56.1,1,9,51,5,56.2,MEDIUM,1
+Artificial Intelligence & ML,Machine Learning,64.3,0,3,75,4,45.3,MEDIUM,0
+Operating Systems,Deadlock Prevention,74.0,2,23,31,1,56.7,MEDIUM,0
+Computer Networks,TCP/IP Protocol,100.0,0,4,45,0,34.6,LOW,0
+Database Management Systems,DBMS Normalization,90.2,0,15,68,0,85.6,HIGH,1
+Computer Networks,TCP/IP Protocol,77.3,1,2,61,1,10.4,LOW,0
+Operating Systems,Deadlock Prevention,59.7,0,0,63,2,0.1,LOW,0
+Database Management Systems,SQL JOIN,80.9,2,12,18,0,34.1,LOW,0
+Software Engineering,Object-Oriented Design,64.8,0,0,91,3,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,74.7,2,1,84,2,2.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,57.9,1,22,73,5,84.7,HIGH,1
+Cybersecurity,Public Key Cryptography,56.7,5,9,80,3,17.8,LOW,0
+Database Management Systems,DBMS Normalization,47.4,2,1,38,6,6.1,LOW,0
+Software Engineering,Object-Oriented Design,81.5,1,4,44,1,18.6,LOW,0
+Computer Architecture,Cache Memory,56.6,4,18,56,4,39.2,LOW,1
+Computer Architecture,Cache Memory,72.7,0,0,90,2,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,75.6,2,4,72,1,10.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,54.9,1,3,39,5,25.6,LOW,0
+Software Engineering,Object-Oriented Design,94.7,1,9,70,0,30.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,56.2,0,1,28,5,26.0,LOW,0
+Database Management Systems,DBMS Normalization,82.8,2,5,94,0,13.8,LOW,0
+Algorithms & Data Structures,Data Structures,87.6,2,11,76,1,26.1,LOW,0
+Database Management Systems,SQL JOIN,76.6,2,20,94,1,43.9,MEDIUM,0
+Database Management Systems,SQL JOIN,70.8,2,27,104,2,58.2,MEDIUM,0
+Algorithms & Data Structures,Data Structures,90.1,2,6,34,1,19.4,LOW,0
+Algorithms & Data Structures,Recursion,68.9,1,2,28,2,14.7,LOW,0
+Software Engineering,Object-Oriented Design,65.8,2,0,112,3,0.2,LOW,0
+Operating Systems,Deadlock Prevention,72.9,4,1,28,4,2.2,LOW,0
+Database Management Systems,SQL JOIN,69.4,2,45,36,2,83.4,HIGH,1
+Computer Architecture,Cache Memory,70.0,0,11,27,2,89.0,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,47.0,2,2,113,5,10.9,LOW,0
+Cybersecurity,Public Key Cryptography,48.1,4,42,63,5,79.0,HIGH,1
+Algorithms & Data Structures,Data Structures,70.1,1,6,36,3,35.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,76.2,2,7,43,1,19.7,LOW,0
+Operating Systems,Deadlock Prevention,88.7,2,21,41,0,44.6,MEDIUM,0
+Computer Networks,TCP/IP Protocol,63.7,4,6,54,5,16.4,LOW,0
+Database Management Systems,SQL JOIN,80.8,3,9,38,1,19.1,LOW,0
+Computer Architecture,Cache Memory,63.2,3,1,54,4,1.9,LOW,0
+Database Management Systems,SQL JOIN,61.4,1,24,52,3,84.5,HIGH,1
+Computer Architecture,Cache Memory,86.8,3,18,112,1,29.2,LOW,0
+Cybersecurity,Public Key Cryptography,59.1,3,3,15,3,13.6,LOW,0
+Software Engineering,Object-Oriented Design,75.0,3,2,40,3,5.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,43.1,0,1,106,6,24.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,35.1,2,15,72,6,73.6,HIGH,1
+Computer Architecture,Cache Memory,79.9,2,19,61,1,45.1,MEDIUM,0
+Cybersecurity,Public Key Cryptography,72.6,0,25,15,2,98.3,HIGH,1
+Artificial Intelligence & ML,Machine Learning,63.8,1,1,39,4,6.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,55.7,0,3,74,6,53.3,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,62.2,4,20,15,3,46.9,MEDIUM,1
+Computer Networks,TCP/IP Protocol,71.0,4,2,53,2,3.0,LOW,0
+Computer Networks,TCP/IP Protocol,69.5,4,1,42,4,1.3,LOW,0
+Software Engineering,Object-Oriented Design,74.8,2,11,67,3,33.1,LOW,0
+Operating Systems,Deadlock Prevention,64.1,2,12,49,3,41.9,MEDIUM,0
+Algorithms & Data Structures,Data Structures,84.2,5,3,38,2,2.1,LOW,0
+Computer Architecture,Cache Memory,72.9,2,3,104,1,8.1,LOW,0
+Computer Architecture,Cache Memory,60.3,1,5,38,3,33.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,67.4,1,12,115,3,52.7,MEDIUM,0
+Database Management Systems,DBMS Normalization,66.3,0,29,65,3,99.1,HIGH,1
+Artificial Intelligence & ML,Machine Learning,68.6,4,6,70,3,11.3,LOW,0
+Cybersecurity,Public Key Cryptography,80.2,1,2,41,2,11.1,LOW,0
+Database Management Systems,SQL JOIN,70.1,1,8,63,3,37.2,LOW,0
+Algorithms & Data Structures,Recursion,66.9,4,11,23,4,28.3,LOW,0
+Operating Systems,Deadlock Prevention,68.4,0,7,62,2,72.7,HIGH,1
+Software Engineering,Object-Oriented Design,65.0,3,10,52,2,24.2,LOW,0
+Database Management Systems,DBMS Normalization,61.2,0,4,15,4,67.1,MEDIUM,0
+Computer Architecture,Cache Memory,59.2,1,15,52,2,67.9,MEDIUM,1
+Computer Architecture,Cache Memory,63.2,0,9,63,4,83.5,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,76.8,0,3,15,3,49.3,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,51.5,0,1,18,5,29.4,LOW,0
+Computer Networks,TCP/IP Protocol,91.5,4,20,29,0,25.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,66.2,4,1,55,5,3.9,LOW,0
+Algorithms & Data Structures,Dynamic Programming,64.7,3,9,20,5,33.4,LOW,1
+Algorithms & Data Structures,Dynamic Programming,35.9,3,2,27,7,15.6,LOW,0
+Programming & Scripting,Python Functions,84.5,0,5,61,2,51.8,MEDIUM,0
+Algorithms & Data Structures,Data Structures,64.0,4,37,76,3,56.6,MEDIUM,1
+Cybersecurity,Public Key Cryptography,75.0,1,10,41,2,44.7,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,73.0,2,22,60,2,54.1,MEDIUM,0
+Computer Architecture,Cache Memory,74.7,2,0,47,1,0.0,LOW,0
+Computer Networks,TCP/IP Protocol,84.7,1,6,72,1,25.7,LOW,0
+Programming & Scripting,Python Functions,84.3,1,4,15,1,23.5,LOW,0
+Computer Architecture,Cache Memory,74.2,1,14,65,2,54.5,MEDIUM,0
+Algorithms & Data Structures,Recursion,42.9,1,12,30,5,78.8,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,56.3,1,4,106,3,23.9,LOW,0
+Cybersecurity,Public Key Cryptography,52.0,0,4,49,5,66.6,MEDIUM,0
+Software Engineering,Object-Oriented Design,72.6,1,2,65,4,13.1,LOW,0
+Algorithms & Data Structures,Dynamic Programming,63.9,0,27,78,3,97.9,HIGH,1
+Computer Networks,TCP/IP Protocol,54.9,2,37,77,4,85.7,HIGH,1
+Programming & Scripting,Python Functions,72.8,4,20,105,2,30.4,LOW,0
+Computer Networks,TCP/IP Protocol,61.1,0,8,96,4,78.4,HIGH,1
+Artificial Intelligence & ML,Machine Learning,77.0,4,32,120,0,38.5,LOW,0
+Algorithms & Data Structures,Data Structures,76.1,2,1,28,2,1.7,LOW,0
+Database Management Systems,SQL JOIN,96.1,1,10,78,2,33.2,LOW,0
+Programming & Scripting,Python Functions,57.5,2,21,72,6,66.3,MEDIUM,1
+Programming & Scripting,Python Functions,92.2,1,16,60,0,50.1,MEDIUM,0
+Computer Architecture,Cache Memory,54.0,1,0,37,5,1.9,LOW,0
+Database Management Systems,SQL JOIN,68.3,2,27,22,3,71.7,HIGH,1
+Database Management Systems,DBMS Normalization,52.7,3,10,80,4,28.7,LOW,0
+Cybersecurity,Public Key Cryptography,72.7,2,0,81,4,2.7,LOW,0
+Computer Architecture,Cache Memory,57.7,2,27,121,4,69.7,MEDIUM,1
+Algorithms & Data Structures,Data Structures,74.6,2,0,15,0,0.0,LOW,0
+Database Management Systems,DBMS Normalization,72.0,2,15,79,1,36.2,LOW,0
+Algorithms & Data Structures,Recursion,66.0,2,17,66,4,50.1,MEDIUM,1
+Cybersecurity,Public Key Cryptography,62.6,1,5,15,4,38.8,LOW,0
+Cybersecurity,Public Key Cryptography,74.6,2,18,56,1,46.3,MEDIUM,0
+Algorithms & Data Structures,Data Structures,59.2,4,25,57,4,48.6,MEDIUM,1
+Database Management Systems,DBMS Normalization,56.6,3,1,101,5,1.9,LOW,0
+Computer Architecture,Cache Memory,70.3,1,38,15,4,95.1,HIGH,1
+Computer Networks,TCP/IP Protocol,91.8,0,5,40,2,51.8,MEDIUM,0
+Computer Architecture,Cache Memory,75.2,0,3,91,5,40.5,MEDIUM,0
+Database Management Systems,SQL JOIN,66.0,3,12,28,4,38.3,LOW,0
+Database Management Systems,DBMS Normalization,62.8,0,10,17,3,90.8,HIGH,1
+Operating Systems,Deadlock Prevention,50.9,3,10,60,5,33.7,LOW,1
+Programming & Scripting,Python Functions,67.3,3,45,66,5,75.8,HIGH,1
+Artificial Intelligence & ML,Machine Learning,77.3,1,13,59,3,53.4,MEDIUM,0
+Database Management Systems,DBMS Normalization,75.6,0,5,54,1,55.9,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,55.2,2,9,60,5,39.0,LOW,1
+Cybersecurity,Public Key Cryptography,81.3,1,34,15,2,91.2,HIGH,1
+Computer Networks,TCP/IP Protocol,51.3,4,3,128,4,5.5,LOW,0
+Programming & Scripting,Python Functions,93.3,0,24,88,0,92.5,HIGH,1
+Computer Networks,TCP/IP Protocol,50.7,1,7,18,4,53.8,MEDIUM,0
+Algorithms & Data Structures,Data Structures,63.1,1,24,84,4,79.9,HIGH,1
+Algorithms & Data Structures,Data Structures,66.1,0,14,80,4,93.9,HIGH,1
+Software Engineering,Object-Oriented Design,58.8,3,1,48,3,3.4,LOW,0
+Algorithms & Data Structures,Data Structures,58.4,1,20,91,5,78.2,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,62.5,2,18,80,3,49.6,MEDIUM,1
+Cybersecurity,Public Key Cryptography,90.8,4,6,26,0,6.9,LOW,0
+Computer Networks,TCP/IP Protocol,62.3,1,30,38,3,92.1,HIGH,1
+Artificial Intelligence & ML,Machine Learning,80.5,1,0,104,3,2.9,LOW,0
+Operating Systems,Deadlock Prevention,56.1,0,1,15,6,27.5,LOW,0
+Database Management Systems,SQL JOIN,81.3,1,16,50,3,59.7,MEDIUM,0
+Operating Systems,Deadlock Prevention,64.9,0,7,58,4,76.4,HIGH,1
+Artificial Intelligence & ML,Machine Learning,72.2,2,11,70,4,31.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,73.7,2,22,34,2,59.8,MEDIUM,0
+Computer Architecture,Cache Memory,76.8,0,7,29,0,68.7,MEDIUM,0
+Cybersecurity,Public Key Cryptography,88.4,2,8,81,0,21.0,LOW,0
+Algorithms & Data Structures,Data Structures,74.8,1,6,62,1,29.0,LOW,0
+Database Management Systems,DBMS Normalization,63.2,3,7,114,4,17.8,LOW,0
+Operating Systems,Deadlock Prevention,75.2,0,11,94,4,83.5,HIGH,1
+Database Management Systems,SQL JOIN,72.9,3,2,94,3,4.9,LOW,0
+Operating Systems,Deadlock Prevention,68.3,0,17,100,3,93.1,HIGH,1
+Software Engineering,Object-Oriented Design,92.9,1,5,59,0,18.9,LOW,0
+Cybersecurity,Public Key Cryptography,68.9,1,1,107,1,5.8,LOW,0
+Computer Networks,TCP/IP Protocol,81.8,0,26,59,0,95.5,HIGH,1
+Software Engineering,Object-Oriented Design,78.6,3,4,19,2,9.6,LOW,0
+Algorithms & Data Structures,Data Structures,60.7,4,36,40,3,61.3,MEDIUM,1
+Operating Systems,Deadlock Prevention,70.3,1,2,81,2,9.3,LOW,0
+Software Engineering,Object-Oriented Design,70.2,3,3,69,3,6.8,LOW,0
+Algorithms & Data Structures,Recursion,66.8,1,7,75,4,35.0,LOW,0
+Database Management Systems,SQL JOIN,61.7,0,10,38,5,91.1,HIGH,1
+Computer Architecture,Cache Memory,63.8,1,0,59,2,0.0,LOW,0
+Operating Systems,Deadlock Prevention,77.4,4,3,15,1,5.3,LOW,0
+Algorithms & Data Structures,Recursion,68.7,0,31,42,2,98.5,HIGH,1
+Database Management Systems,SQL JOIN,59.7,1,14,34,4,70.2,HIGH,1
+Software Engineering,Object-Oriented Design,78.6,0,3,33,3,42.6,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,69.6,1,26,47,2,78.6,HIGH,1
+Artificial Intelligence & ML,Machine Learning,71.2,0,4,52,3,50.7,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,66.1,0,36,64,3,100.0,HIGH,1
+Database Management Systems,DBMS Normalization,66.1,2,3,69,2,10.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,69.3,2,13,97,2,35.7,LOW,0
+Software Engineering,Object-Oriented Design,73.1,2,1,95,1,3.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,48.3,2,7,54,4,34.9,LOW,0
+Algorithms & Data Structures,Dynamic Programming,54.0,1,11,76,4,59.7,MEDIUM,0
+Operating Systems,Deadlock Prevention,69.8,1,4,89,2,18.8,LOW,0
+Operating Systems,Deadlock Prevention,58.4,2,0,26,5,0.0,LOW,0
+Algorithms & Data Structures,Recursion,69.4,1,2,119,2,11.0,LOW,0
+Operating Systems,Deadlock Prevention,68.7,1,12,77,3,52.1,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,66.5,0,0,27,1,0.0,LOW,0
+Software Engineering,Object-Oriented Design,81.9,3,0,68,0,0.0,LOW,0
+Database Management Systems,SQL JOIN,67.7,3,11,44,3,30.3,LOW,0
+Operating Systems,Deadlock Prevention,95.1,2,0,136,1,2.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,82.9,1,5,64,1,20.4,LOW,0
+Database Management Systems,SQL JOIN,56.5,5,15,110,4,26.7,LOW,1
+Computer Networks,TCP/IP Protocol,57.0,2,17,72,5,57.6,MEDIUM,1
+Software Engineering,Object-Oriented Design,92.6,3,0,24,0,0.5,LOW,0
+Database Management Systems,DBMS Normalization,61.2,1,12,66,2,55.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,46.8,1,12,119,6,71.2,HIGH,1
+Database Management Systems,SQL JOIN,75.1,3,27,20,2,56.4,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,62.4,3,1,63,3,2.7,LOW,0
+Operating Systems,Deadlock Prevention,60.7,0,0,49,2,0.6,LOW,0
+Database Management Systems,DBMS Normalization,64.4,0,9,43,3,84.1,HIGH,1
+Artificial Intelligence & ML,Machine Learning,45.6,2,2,60,5,12.8,LOW,0
+Artificial Intelligence & ML,Machine Learning,58.9,2,10,51,4,40.2,MEDIUM,0
+Database Management Systems,SQL JOIN,64.9,1,2,82,1,12.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,60.1,2,8,25,3,34.6,LOW,0
+Computer Architecture,Cache Memory,57.6,2,23,15,2,71.5,HIGH,1
+Computer Architecture,Cache Memory,59.4,0,4,65,3,60.3,MEDIUM,0
+Algorithms & Data Structures,Recursion,46.2,3,8,72,5,32.3,LOW,1
+Database Management Systems,SQL JOIN,69.8,4,7,65,4,14.7,LOW,0
+Database Management Systems,SQL JOIN,71.5,3,2,64,1,5.1,LOW,0
+Database Management Systems,SQL JOIN,64.7,1,5,89,2,29.7,LOW,0
+Algorithms & Data Structures,Recursion,56.7,1,16,44,5,77.3,HIGH,1
+Operating Systems,Deadlock Prevention,44.3,0,7,74,7,91.4,HIGH,1
+Operating Systems,Deadlock Prevention,77.5,2,15,68,1,35.6,LOW,0
+Programming & Scripting,Python Functions,89.4,0,4,21,0,44.6,MEDIUM,0
+Operating Systems,Deadlock Prevention,45.9,1,5,69,5,41.0,MEDIUM,0
+Programming & Scripting,Python Functions,60.3,2,15,97,3,46.9,MEDIUM,1
+Algorithms & Data Structures,Data Structures,91.0,2,4,58,1,9.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,63.2,2,10,55,5,36.6,LOW,1
+Computer Architecture,Cache Memory,68.6,2,10,16,4,40.7,MEDIUM,0
+Programming & Scripting,Python Functions,74.3,0,16,88,3,93.0,HIGH,1
+Programming & Scripting,Python Functions,91.1,1,13,93,0,41.0,MEDIUM,0
+Algorithms & Data Structures,Recursion,74.4,0,5,49,3,60.1,MEDIUM,0
+Cybersecurity,Public Key Cryptography,62.9,2,21,49,4,62.8,MEDIUM,1
+Computer Networks,TCP/IP Protocol,82.6,1,7,15,0,37.2,LOW,0
+Algorithms & Data Structures,Recursion,25.0,2,1,51,9,15.7,LOW,0
+Algorithms & Data Structures,Recursion,70.8,1,26,106,3,78.2,HIGH,1
+Computer Architecture,Cache Memory,51.0,1,6,38,4,45.7,MEDIUM,0
+Programming & Scripting,Python Functions,71.3,1,14,41,2,59.8,MEDIUM,0
+Programming & Scripting,Python Functions,88.9,2,14,69,2,34.1,LOW,0
+Operating Systems,Deadlock Prevention,72.9,0,27,43,2,99.5,HIGH,1
+Operating Systems,Deadlock Prevention,67.7,0,35,88,3,100.0,HIGH,1
+Operating Systems,Deadlock Prevention,63.0,5,1,102,3,3.5,LOW,0
+Operating Systems,Deadlock Prevention,68.2,1,19,63,4,71.9,HIGH,1
+Computer Networks,TCP/IP Protocol,88.4,1,21,52,0,62.1,MEDIUM,0
+Software Engineering,Object-Oriented Design,69.2,1,0,89,4,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,54.2,0,2,45,6,44.1,MEDIUM,0
+Computer Networks,TCP/IP Protocol,93.2,2,5,73,0,9.4,LOW,0
+Algorithms & Data Structures,Recursion,73.7,3,0,81,4,0.0,LOW,0
+Software Engineering,Object-Oriented Design,61.8,1,6,54,5,38.6,LOW,0
+Software Engineering,Object-Oriented Design,68.1,1,3,44,5,18.8,LOW,0
+Operating Systems,Deadlock Prevention,71.0,0,5,68,4,60.0,MEDIUM,0
+Algorithms & Data Structures,Recursion,41.5,1,1,25,5,12.6,LOW,0
+Programming & Scripting,Python Functions,78.6,5,5,74,0,5.7,LOW,0
+Database Management Systems,DBMS Normalization,80.1,2,15,93,3,36.9,LOW,0
+Database Management Systems,SQL JOIN,49.9,1,1,50,5,9.7,LOW,0
+Cybersecurity,Public Key Cryptography,63.9,0,21,58,4,100.0,HIGH,1
+Computer Architecture,Cache Memory,67.0,5,17,37,3,30.1,LOW,1
+Operating Systems,Deadlock Prevention,74.3,1,1,48,2,8.0,LOW,0
+Algorithms & Data Structures,Data Structures,48.0,0,21,79,5,100.0,HIGH,1
+Algorithms & Data Structures,Recursion,77.5,3,19,34,2,39.5,LOW,0
+Database Management Systems,DBMS Normalization,100.0,4,0,74,0,0.0,LOW,0
+Algorithms & Data Structures,Recursion,47.2,1,6,71,4,47.1,MEDIUM,0
+Cybersecurity,Public Key Cryptography,72.2,1,0,35,2,0.1,LOW,0
+Algorithms & Data Structures,Data Structures,70.4,2,1,77,4,2.9,LOW,0
+Cybersecurity,Public Key Cryptography,65.8,0,8,15,3,83.8,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,79.2,1,12,35,0,46.1,MEDIUM,0
+Database Management Systems,DBMS Normalization,70.2,1,6,52,3,34.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,58.8,2,12,53,4,44.6,MEDIUM,0
+Cybersecurity,Public Key Cryptography,53.5,0,16,46,4,99.8,HIGH,1
+Database Management Systems,SQL JOIN,80.2,2,2,52,2,2.8,LOW,0
+Database Management Systems,SQL JOIN,67.6,1,25,68,1,78.9,HIGH,1
+Database Management Systems,DBMS Normalization,70.3,0,3,73,2,38.3,LOW,0
+Artificial Intelligence & ML,Machine Learning,58.4,3,7,102,3,16.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,60.8,2,28,55,3,72.7,HIGH,1
+Database Management Systems,SQL JOIN,85.3,1,2,50,0,6.7,LOW,0
+Computer Networks,TCP/IP Protocol,44.0,1,5,58,5,45.6,MEDIUM,0
+Database Management Systems,DBMS Normalization,52.6,2,17,54,6,67.2,MEDIUM,1
+Computer Networks,TCP/IP Protocol,79.2,1,4,49,0,19.0,LOW,0
+Artificial Intelligence & ML,Machine Learning,72.6,2,16,15,3,51.6,MEDIUM,0
+Algorithms & Data Structures,Recursion,65.4,5,10,65,5,15.5,LOW,1
+Algorithms & Data Structures,Dynamic Programming,57.7,2,0,63,5,0.0,LOW,0
+Operating Systems,Deadlock Prevention,72.3,1,2,70,2,11.9,LOW,0
+Artificial Intelligence & ML,Machine Learning,58.0,0,2,15,4,45.3,MEDIUM,0
+Database Management Systems,SQL JOIN,64.6,1,6,59,3,36.1,LOW,0
+Computer Architecture,Cache Memory,71.7,4,25,91,4,42.0,MEDIUM,0
+Database Management Systems,DBMS Normalization,60.9,0,3,41,4,51.9,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,65.1,2,5,124,4,18.8,LOW,0
+Cybersecurity,Public Key Cryptography,60.7,0,45,26,4,97.4,HIGH,1
+Cybersecurity,Public Key Cryptography,44.1,0,21,42,6,99.4,HIGH,1
+Computer Networks,TCP/IP Protocol,76.1,0,14,71,1,88.4,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,56.6,1,16,82,5,73.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,78.6,2,20,50,0,46.5,MEDIUM,0
+Computer Networks,TCP/IP Protocol,91.2,1,21,33,2,67.9,MEDIUM,0
+Cybersecurity,Public Key Cryptography,32.3,1,45,38,7,97.3,HIGH,1
+Computer Architecture,Cache Memory,52.8,2,12,63,4,44.0,MEDIUM,0
+Cybersecurity,Public Key Cryptography,75.9,0,25,25,2,98.2,HIGH,1
+Database Management Systems,DBMS Normalization,80.0,2,0,52,1,0.5,LOW,0
+Algorithms & Data Structures,Dynamic Programming,58.7,2,18,57,5,59.8,MEDIUM,1
+Algorithms & Data Structures,Data Structures,60.0,1,2,48,4,14.7,LOW,0
+Artificial Intelligence & ML,Machine Learning,85.9,1,3,26,2,15.2,LOW,0
+Artificial Intelligence & ML,Machine Learning,60.7,2,4,56,3,16.8,LOW,0
+Algorithms & Data Structures,Recursion,79.4,0,5,15,2,62.7,MEDIUM,0
+Database Management Systems,DBMS Normalization,75.7,4,32,132,3,41.1,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,74.8,2,2,42,2,5.7,LOW,0
+Computer Networks,TCP/IP Protocol,88.9,1,1,70,0,0.7,LOW,0
+Algorithms & Data Structures,Dynamic Programming,40.9,1,24,106,5,92.3,HIGH,1
+Computer Architecture,Cache Memory,80.6,0,6,65,1,58.7,MEDIUM,0
+Database Management Systems,SQL JOIN,71.2,2,21,90,2,52.2,MEDIUM,0
+Algorithms & Data Structures,Recursion,79.4,4,37,58,2,50.5,MEDIUM,0
+Programming & Scripting,Python Functions,85.0,4,8,55,0,12.3,LOW,0
+Computer Networks,TCP/IP Protocol,90.0,2,2,19,0,7.4,LOW,0
+Algorithms & Data Structures,Dynamic Programming,72.1,1,2,54,4,13.2,LOW,0
+Cybersecurity,Public Key Cryptography,70.2,1,21,38,3,74.1,HIGH,1
+Programming & Scripting,Python Functions,87.9,1,16,53,1,50.7,MEDIUM,0
+Computer Networks,TCP/IP Protocol,62.8,0,8,17,4,90.8,HIGH,1
+Algorithms & Data Structures,Data Structures,68.6,2,3,80,4,10.1,LOW,0
+Software Engineering,Object-Oriented Design,76.5,2,26,66,3,61.4,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,79.4,3,5,70,2,10.9,LOW,0
+Software Engineering,Object-Oriented Design,87.9,1,26,89,3,70.6,HIGH,1
+Algorithms & Data Structures,Data Structures,80.4,3,4,107,1,7.9,LOW,0
+Computer Architecture,Cache Memory,56.9,0,6,108,4,70.8,HIGH,1
+Computer Networks,TCP/IP Protocol,79.0,1,0,46,2,2.3,LOW,0
+Computer Networks,TCP/IP Protocol,76.9,1,6,22,2,34.3,LOW,0
+Cybersecurity,Public Key Cryptography,64.5,0,18,114,2,95.7,HIGH,1
+Operating Systems,Deadlock Prevention,55.0,0,0,53,5,0.0,LOW,0
+Database Management Systems,SQL JOIN,77.4,1,9,15,2,46.7,MEDIUM,0
+Algorithms & Data Structures,Dynamic Programming,49.9,3,5,52,5,22.5,LOW,0
+Operating Systems,Deadlock Prevention,89.3,0,3,111,0,28.6,LOW,0
+Computer Architecture,Cache Memory,54.0,1,1,56,7,9.9,LOW,0
+Database Management Systems,SQL JOIN,75.0,4,21,76,1,33.0,LOW,0
+Database Management Systems,DBMS Normalization,48.5,0,5,58,5,76.7,HIGH,1
+Computer Architecture,Cache Memory,45.6,0,6,15,4,93.0,HIGH,1
+Artificial Intelligence & ML,Machine Learning,76.2,3,11,69,2,19.2,LOW,0
+Operating Systems,Deadlock Prevention,77.2,2,2,56,3,6.8,LOW,0
+Algorithms & Data Structures,Recursion,87.0,5,8,18,0,10.9,LOW,0
+Computer Architecture,Cache Memory,71.7,3,5,83,2,10.1,LOW,0
+Artificial Intelligence & ML,Machine Learning,85.7,1,18,42,2,63.0,MEDIUM,0
+Algorithms & Data Structures,Recursion,55.7,2,2,131,4,8.6,LOW,0
+Artificial Intelligence & ML,Machine Learning,53.9,1,16,83,4,73.8,HIGH,1
+Software Engineering,Object-Oriented Design,79.0,1,13,106,2,46.7,MEDIUM,0
+Operating Systems,Deadlock Prevention,69.4,2,2,93,2,8.1,LOW,0
+Algorithms & Data Structures,Recursion,39.6,1,12,72,6,78.5,HIGH,1
+Algorithms & Data Structures,Data Structures,72.2,3,5,80,4,12.4,LOW,0
+Software Engineering,Object-Oriented Design,82.5,0,7,33,3,71.4,HIGH,1
+Artificial Intelligence & ML,Machine Learning,72.8,0,26,72,4,98.8,HIGH,1
+Software Engineering,Object-Oriented Design,89.1,0,0,55,0,0.0,LOW,0
+Algorithms & Data Structures,Data Structures,65.0,2,0,53,2,0.5,LOW,0
+Algorithms & Data Structures,Recursion,65.3,0,13,15,2,94.8,HIGH,1
+Algorithms & Data Structures,Dynamic Programming,60.3,0,5,50,3,70.3,HIGH,1
+Operating Systems,Deadlock Prevention,79.1,0,9,58,2,74.0,HIGH,1
+Operating Systems,Deadlock Prevention,47.7,0,12,95,4,95.8,HIGH,1
+Software Engineering,Object-Oriented Design,82.0,2,0,15,1,0.0,LOW,0
+Computer Networks,TCP/IP Protocol,77.5,1,8,48,2,35.1,LOW,0
+Algorithms & Data Structures,Recursion,70.0,3,28,44,3,57.5,MEDIUM,0
+Computer Architecture,Cache Memory,63.6,0,6,40,3,71.8,HIGH,1
+Algorithms & Data Structures,Recursion,70.4,0,14,63,3,94.8,HIGH,1
+Database Management Systems,SQL JOIN,60.0,3,14,34,5,41.4,MEDIUM,1
+Operating Systems,Deadlock Prevention,66.8,0,10,44,2,88.2,HIGH,1
+Programming & Scripting,Python Functions,100.0,1,11,61,0,32.6,LOW,0
+Operating Systems,Deadlock Prevention,57.6,0,7,93,3,79.0,HIGH,1
+Programming & Scripting,Python Functions,95.5,0,1,71,0,12.3,LOW,0
+Algorithms & Data Structures,Dynamic Programming,73.6,2,9,38,2,27.8,LOW,0
+Algorithms & Data Structures,Dynamic Programming,58.1,2,6,60,2,23.7,LOW,0
+Programming & Scripting,Python Functions,64.9,1,5,37,3,29.3,LOW,0
+Artificial Intelligence & ML,Machine Learning,33.7,0,8,84,8,97.0,HIGH,1
+Algorithms & Data Structures,Data Structures,72.1,0,32,23,3,99.3,HIGH,1
+Computer Architecture,Cache Memory,100.0,3,1,107,0,0.0,LOW,0
+Cybersecurity,Public Key Cryptography,82.3,4,2,46,2,3.9,LOW,0
+Programming & Scripting,Python Functions,74.9,3,29,85,2,51.5,MEDIUM,0
+Algorithms & Data Structures,Data Structures,61.8,3,3,82,4,8.2,LOW,0
+Algorithms & Data Structures,Dynamic Programming,74.3,5,13,15,3,24.0,LOW,0
+Computer Architecture,Cache Memory,85.9,3,10,92,3,17.9,LOW,0
+Cybersecurity,Public Key Cryptography,79.5,1,6,78,2,25.3,LOW,0
+Algorithms & Data Structures,Recursion,87.1,1,39,30,1,88.4,HIGH,1
+Computer Architecture,Cache Memory,70.7,1,7,49,3,37.0,LOW,0
+Algorithms & Data Structures,Data Structures,76.4,2,4,84,2,12.2,LOW,0
+Algorithms & Data Structures,Data Structures,51.9,5,7,104,4,12.9,LOW,0
+Computer Networks,TCP/IP Protocol,74.5,1,6,25,1,30.1,LOW,0
+Algorithms & Data Structures,Recursion,53.4,0,2,74,5,39.2,LOW,0
+Computer Networks,TCP/IP Protocol,99.2,1,2,54,0,7.0,LOW,0
+Cybersecurity,Public Key Cryptography,68.8,0,33,72,4,100.0,HIGH,1
+Database Management Systems,SQL JOIN,69.4,0,14,15,1,94.3,HIGH,1
+Software Engineering,Object-Oriented Design,75.8,1,0,67,1,0.6,LOW,0
+Operating Systems,Deadlock Prevention,86.4,2,31,43,0,57.7,MEDIUM,0
+Cybersecurity,Public Key Cryptography,95.3,2,45,52,0,68.8,MEDIUM,0
+Artificial Intelligence & ML,Machine Learning,77.0,0,7,41,1,69.6,MEDIUM,0
+Algorithms & Data Structures,Data Structures,71.1,3,15,50,2,34.0,LOW,0
+Computer Networks,TCP/IP Protocol,78.0,2,10,66,3,26.7,LOW,0
+Algorithms & Data Structures,Recursion,57.4,3,30,83,2,58.8,MEDIUM,1
+Computer Networks,TCP/IP Protocol,97.8,2,1,68,0,3.0,LOW,0
+Algorithms & Data Structures,Dynamic Programming,57.3,3,2,17,2,8.6,LOW,0
+Algorithms & Data Structures,Dynamic Programming,74.9,1,14,64,2,55.2,MEDIUM,0
+Database Management Systems,DBMS Normalization,54.1,1,18,52,3,81.9,HIGH,1
